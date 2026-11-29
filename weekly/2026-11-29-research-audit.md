@@ -86,7 +86,11 @@ TravisはShazam取得中に2→1位へ更新、最終取得1位を採用。Spoti
 
 公開前のPC実ブラウザーでは既存11/22版のランキングを確認、幅1348px・document scrollWidth1348px。更新HTMLの公開前実画面は未確認。ブラウザーにviewport変更APIがなく、前回DevToolsの組織制限を回避しないためスマホ幅の実ブラウザーは未確認。CSSの折返し・minmax・横スクロール維持はコードで確認しただけで、スマホ実画面確認済みとは報告しない。
 
-公開後のPages反映・PC表示はコミット後に追記する。
+公開後確認：更新コミット `69baabd7cca8d77a0a1be2915d64a40b9f32c6cd` のPages build and deployment（run46241595806）はsuccess。公開URL https://aoblueee.github.io/trend/ がHTTP200、190331bytes、SHA-256 `d206ec304f7c86b5c1ec6f511afd80fccb16e34b8dd91e0e71e282ffb07dfcfb` でローカルindex.htmlとバイト一致。
+
+公開後PC実ブラウザー（clientWidth1348px）で11/29表示を確認。7〜11月すべてのボタン、Games→All、JAPAN→GLOBALを実クリック。JAPAN10、GLOBAL HOT10＋EARLY5と各Spotifyリンク、Shopping3、Early10を実DOMで照合。全主要12セクションに高さがあり、空の表示グリッドなし。document scrollWidth1348px、ランキング表1108px、History図1114px・6点／23系列ボタン。カード・曲・Shoppingの内部はみ出し検出0。実スクリーンショットでランキング／カテゴリー、長い商品名・説明、GLOBAL曲リスト、History凡例とEarly上段を確認。COMING SOON0件は説明文を表示。ブラウザー拡張のメタデータ送信エラーは観測されたが、今回のページ切替・描画は動作した。スマホ幅と更新HTMLの公開前実画面は引き続き未確認。
+
+既存 `.github/workflows/weekly-refresh-20260919.yml` のpush実行は今回もfailure（run46241596228、jobs0件）。直前の11/22コミットでも同じ失敗があり、今回のHTML更新で新規発生したとは扱わない。過去9月更新用workflowは変更せず、Pagesの成功と今回のJS／描画検証を別々に記録した。
 
 ## 候補・追跡の個別記録
 
