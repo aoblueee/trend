@@ -81,7 +81,9 @@ node weekly/2026-12-06-validation.cjs：PASS。JS構文、六か月・カテゴ�
 
 実画面：公開後PC幅1348pxで12月初期表示、7〜12月の全月切替、Gamesの空表示とAll復帰、JAPAN10→GLOBAL HOT10/EARLY5、Spotify15、Shopping、履歴チャートの選択凡例・月ラベルとランキングを確認。ページ横幅1348px＝画面幅、カードのはみ出し0。表・カテゴリボタンは横スクロールで領域内に収まる。更新HTMLの公開前プレビューとスマホ幅の実表示は未確認。DOMスタブは実画面確認の代替にしない。ブラウザーの記録エラーは拡張機能由来で、サイト実行エラーは観測されなかった。
 
-公開確認：本体更新コミット a75a5fa4c596c4c74d5036da385e1536fb3f589d のPages build and deploymentはsuccess。公開HTTP本文と編集済みindex.htmlのSHA256完全一致を確認（修正追補の最終公開確認は下記追記）。既存weekly-refresh-20260919.ymlは以前のコミット同様failure、Pages公開とは別の既存ワークフロー不具合。今回の公開を妨げていない。
+公開確認：本体更新コミット a75a5fa4c596c4c74d5036da385e1536fb3f589d のPages build and deploymentはsuccess。公開HTTP本文と編集済みindex.htmlのSHA256完全一致を確認。既存weekly-refresh-20260919.ymlは以前のコミット同様failure、Pages公開とは別の既存ワークフロー不具合。今回の公開を妨げていない。
+
+最終公開確認：修正コミット c680c60107a8aaf06adad30a75667fde76683af1 のPagesデプロイsuccess。公開HTTP本文のSHA256は0e4a170c0667519f62ff971436c3b6b8deb7d641e91dadeae1f063419acf4738でローカルindex.htmlと完全一致。PC実ブラウザー再読込でDecember 2026、監査32行・新顔17・追跡13・取得不可2、幅1348px＝ページ幅を確認。本追記は記録のみでHTML変更なし。
 
 ## 候補別記録
 
