@@ -347,7 +347,7 @@
    "country": "日本",
    "population": "対象流通、年代未確認",
    "measurement": "国内パッケージ・DLカード・本体同梱の推計",
-   "comparison": "同条件実数未取得",
+   "comparison": "200759→48124本、−76.0%。初週4日→当週7日の発売日数差あり",
    "next_evidence": "実需要の同条件比較と若者属性"
   },
   {
@@ -363,7 +363,7 @@
    "country": "日本",
    "population": "映画館動員・年代不明",
    "measurement": "全国興行通信社集計の転載",
-   "comparison": "同条件実数未取得",
+   "comparison": "同じ週末3日：35.2万→23.1万人、5.90億→3.82億円",
    "next_evidence": "実需要の同条件比較と若者属性"
   },
   {
@@ -379,7 +379,7 @@
    "country": "日本",
    "population": "対象流通、年代未確認",
    "measurement": "国内パッケージ・DLカード・本体同梱の推計",
-   "comparison": "同条件実数未取得",
+   "comparison": "同じ7日：10486→12764本、+21.7%、3位→3位",
    "next_evidence": "実需要の同条件比較と若者属性"
   },
   {
@@ -395,7 +395,7 @@
    "country": "日本",
    "population": "トーハン対象書籍",
    "measurement": "トーハン取次順位、冊数非公表",
-   "comparison": "同条件実数未取得",
+   "comparison": "取次総合5位→6位、冊数は非公表・増減率不明",
    "next_evidence": "実需要の同条件比較と若者属性"
   },
   {
@@ -411,7 +411,7 @@
    "country": "日本",
    "population": "トーハン対象書籍",
    "measurement": "トーハン取次順位、冊数非公表",
-   "comparison": "同条件実数未取得",
+   "comparison": "取次総合1位→1位、冊数は非公表・増減率不明",
    "next_evidence": "実需要の同条件比較と若者属性"
   },
   {
@@ -449,9 +449,9 @@
   {
    "n": "上海もち系スイーツ",
    "state": "若者支持 WATCH",
-   "e": "アスマークの独立した若者600名調査でも女性の反応を検知。Trepo前週調査とは別観測だが、実売時系列・若年女性比率の実数は未確認。次：同店同SKUの購入推移。 確認12/6。 https://www.asmarq.co.jp/data/gen_z_trends_26_second_half/",
+   "e": "アスマークの独立した若者600名調査でも女性の反応を検知。Trepo前週調査とは別観測だが、実売時系列・若年女性比率の実数は未確認。次：同店同SKUの購入推移。 確認12/6。 https://www.asmarq.co.jp/data/gen_z_trends_26_second_half/ 前週のフルーツ餅（上海もち系）と同一候補に統合。最新調査支持を再検知した継続追跡で、新規発見には数えない。",
    "url": "https://www.asmarq.co.jp/data/gen_z_trends_26_second_half/",
-   "origin": "new",
+   "origin": "tracking",
    "category": "survey",
    "observed": "2026年下半期回顧／次期予測、回答日範囲未抽出",
    "published": "12/4",
@@ -571,7 +571,7 @@
    "country": "日本",
    "population": "映画館動員・年代不明",
    "measurement": "全国興行通信社集計の転載",
-   "comparison": "同条件実数未取得",
+   "comparison": "週末3日：25.6万→8.7万人、−66.0%",
    "next_evidence": "実需要の同条件比較と若者属性"
   },
   {
@@ -619,7 +619,7 @@
    "country": "日本",
    "population": "対象流通、年代未確認",
    "measurement": "国内パッケージ・DLカード・本体同梱の推計",
-   "comparison": "同条件実数未取得",
+   "comparison": "同じ7日：35295→29647本、−16.0%、2位→2位",
    "next_evidence": "実需要の同条件比較と若者属性"
   },
   {
@@ -751,44 +751,12 @@
    "next_evidence": "実需要の同条件比較と若者属性"
   },
   {
-   "n": "フルーツ餅（上海もち系）",
-   "state": "観測不能／相対枠外",
-   "e": "今回同条件の需要比較を取得できず掲載終了。前回根拠最終確認11/29。失速や人気消失とは断定しない。",
-   "url": "https://prtimes.jp/main/html/rd/p/000000062.000082823.html",
-   "origin": "tracking",
-   "category": "https://prtimes.jp/main/html/rd/p/000000062.000082823.html",
-   "observed": "今回未取得・前回11/29",
-   "published": "最新需要未取得、前回確認11/29",
-   "checked": "2026-12-06",
-   "country": "GLOBAL音楽以外は日本",
-   "population": "媒体の対象範囲・年齢不明（若者調査は15〜29歳600名）",
-   "measurement": "本文の指標に限定",
-   "comparison": "同条件実数未取得",
-   "next_evidence": "実需要の同条件比較と若者属性"
-  },
-  {
    "n": "TVerのテレビ視聴",
    "state": "観測不能／相対枠外",
    "e": "今回同条件の需要比較を取得できず掲載終了。前回根拠最終確認11/29。失速や人気消失とは断定しない。",
    "url": "https://prtimes.jp/main/html/rd/p/000000542.000002492.html",
    "origin": "tracking",
    "category": "https://prtimes.jp/main/html/rd/p/000000542.000002492.html",
-   "observed": "今回未取得・前回11/29",
-   "published": "最新需要未取得、前回確認11/29",
-   "checked": "2026-12-06",
-   "country": "GLOBAL音楽以外は日本",
-   "population": "媒体の対象範囲・年齢不明（若者調査は15〜29歳600名）",
-   "measurement": "本文の指標に限定",
-   "comparison": "同条件実数未取得",
-   "next_evidence": "実需要の同条件比較と若者属性"
-  },
-  {
-   "n": "VIVANT（2023）",
-   "state": "観測不能／相対枠外",
-   "e": "今回同条件の需要比較を取得できず掲載終了。前回根拠最終確認11/29。失速や人気消失とは断定しない。",
-   "url": "https://play.rakuten.co.jp/static/ranking",
-   "origin": "tracking",
-   "category": "https://play.rakuten.co.jp/static/ranking",
    "observed": "今回未取得・前回11/29",
    "published": "最新需要未取得、前回確認11/29",
    "checked": "2026-12-06",
@@ -811,7 +779,7 @@
    "country": "GLOBAL音楽以外は日本",
    "population": "媒体の対象範囲・年齢不明（若者調査は15〜29歳600名）",
    "measurement": "パネル視聴人数",
-   "comparison": "同条件実数未取得",
+   "comparison": "同じ7日パネル518→283人、3→10位、−45.4%",
    "next_evidence": "実需要の同条件比較と若者属性"
   },
   {

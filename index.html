@@ -43,7 +43,7 @@ h1{font-size:clamp(25px,4vw,34px)}h2{font-size:23px}.section{scroll-margin-top:1
 <section id="analysis" class="section"><h2>Monthly Analysis</h2><div class="card" id="analysiscard"></div></section>
 
 
-<section id="audit" class="section"><h2>Discovery Audit</h2><div class="card"><div class="auditbar" id="auditcounts"></div><p class="ev" id="auditnote"></p><p class="ev">音楽の除外はスコープ変更であり、人気低下によるOUTとは数えません。Google Trends・非音楽UGC日次増分・食品POSは未確認。検索はメルカリ内部データの一部を確認。探索ログと確認できた範囲を公開し、未調査・未確認を成功扱いにしません。</p><a href="https://github.com/aoblueee/trend/blob/main/weekly/2026-12-06-research-audit.md">12/6版の調査記録 ↗</a> · <a href="weekly/2026-11-10-editorial-review.md">11/10の訂正・評価 ↗</a></div></section>
+<section id="audit" class="section"><h2>Discovery Audit</h2><div class="card"><div class="auditbar" id="auditcounts"></div><p class="ev" id="auditnote"></p><p class="ev">音楽の除外はスコープ変更であり、人気低下によるOUTとは数えません。Google Trends・非音楽UGC日次増分・食品POSは未確認。検索需要の確認範囲は選択月の調査記録に記載。探索ログと確認できた範囲を公開し、未調査・未確認を成功扱いにしません。</p><a href="https://github.com/aoblueee/trend/blob/main/weekly/2026-12-06-research-audit.md">12/6版の調査記録 ↗</a> · <a href="weekly/2026-11-10-editorial-review.md">11/10の訂正・評価 ↗</a></div></section>
 
 <section id="appendix" class="section"><h2>Appendix</h2><details class="card"><summary>新しい探索・採点仕様を表示</summary><div class="appendix"><div class="method"><h3>Blind Discovery</h3><p>カテゴリー名による候補探索と既存項目の追跡を分離。候補記録の実数を表示し、全カテゴリー・全6系統の完全巡回とは主張しません。</p></div><div class="method"><h3>Velocity /30</h3><p>同期間・同指標の実数変化を優先。順位差は成長率に換算せず、初動と継続増加を区別。</p></div><div class="method"><h3>Freshness /20</h3><p>直近1〜3か月で新しい行動・購買・UGCが生まれたか。</p></div><div class="method"><h3>Evidence /20</h3><p>再生、販売、興収、DL、利用率など直接的で新しい実利用データを優先。</p></div><div class="method"><h3>Source Diversity /15</h3><p>Survey / Social・UGC / Search / Platform・Chart / Consumption・Retail / Officialを独立評価。転載は同一観測。</p></div><div class="method"><h3>Current Scale /15</h3><p>現在の規模。巨大でも直近の速度が弱い場合は上位固定しません。</p></div><div class="method"><h3>Incumbency Check</h3><p>前回掲載TrendがBlind Discoveryで自然に再検知されなければ、直近需要を追跡。減速・相対的な枠外・観測不能を区別し、未取得をCoolingにしない。</p></div><div class="method"><h3>Trend Lifecycle</h3><p>Forecast → Early → Breakout/Main → Peak → Cooling → Out。Early内でも急伸／再燃・高水準／減速・接点拡大WATCH・発表／初動待ちを分離。接点数を総合点へ加点しない。</p></div><div class="method"><h3>Shopping Score /100</h3><p>具体SKU単位でFreshness / Velocityを必須ゲートにし、実売・品薄・予約・再販を追跡。</p></div><div class="method"><h3>Music Radar</h3><p>Chart Position × VelocityでHOTとEARLYを分離。BGM FITはInstagram用途の補助タグで、順位には加点しません。</p></div></div><div class="legacy">※7〜8月は旧6軸スコアを保存。9月の再評価分から新5軸へ移行しています。</div></details></section>
 
@@ -1764,7 +1764,7 @@ const scopeScanDec=[
   "country": "日本",
   "population": "対象流通、年代未確認",
   "measurement": "国内パッケージ・DLカード・本体同梱の推計",
-  "comparison": "同条件実数未取得",
+  "comparison": "200759→48124本、−76.0%。初週4日→当週7日の発売日数差あり",
   "next_evidence": "実需要の同条件比較と若者属性"
  },
  {
@@ -1780,7 +1780,7 @@ const scopeScanDec=[
   "country": "日本",
   "population": "映画館動員・年代不明",
   "measurement": "全国興行通信社集計の転載",
-  "comparison": "同条件実数未取得",
+  "comparison": "同じ週末3日：35.2万→23.1万人、5.90億→3.82億円",
   "next_evidence": "実需要の同条件比較と若者属性"
  },
  {
@@ -1796,7 +1796,7 @@ const scopeScanDec=[
   "country": "日本",
   "population": "対象流通、年代未確認",
   "measurement": "国内パッケージ・DLカード・本体同梱の推計",
-  "comparison": "同条件実数未取得",
+  "comparison": "同じ7日：10486→12764本、+21.7%、3位→3位",
   "next_evidence": "実需要の同条件比較と若者属性"
  },
  {
@@ -1812,7 +1812,7 @@ const scopeScanDec=[
   "country": "日本",
   "population": "トーハン対象書籍",
   "measurement": "トーハン取次順位、冊数非公表",
-  "comparison": "同条件実数未取得",
+  "comparison": "取次総合5位→6位、冊数は非公表・増減率不明",
   "next_evidence": "実需要の同条件比較と若者属性"
  },
  {
@@ -1828,7 +1828,7 @@ const scopeScanDec=[
   "country": "日本",
   "population": "トーハン対象書籍",
   "measurement": "トーハン取次順位、冊数非公表",
-  "comparison": "同条件実数未取得",
+  "comparison": "取次総合1位→1位、冊数は非公表・増減率不明",
   "next_evidence": "実需要の同条件比較と若者属性"
  },
  {
@@ -1866,9 +1866,9 @@ const scopeScanDec=[
  {
   "n": "上海もち系スイーツ",
   "state": "若者支持 WATCH",
-  "e": "アスマークの独立した若者600名調査でも女性の反応を検知。Trepo前週調査とは別観測だが、実売時系列・若年女性比率の実数は未確認。次：同店同SKUの購入推移。 確認12/6。 https://www.asmarq.co.jp/data/gen_z_trends_26_second_half/",
+  "e": "アスマークの独立した若者600名調査でも女性の反応を検知。Trepo前週調査とは別観測だが、実売時系列・若年女性比率の実数は未確認。次：同店同SKUの購入推移。 確認12/6。 https://www.asmarq.co.jp/data/gen_z_trends_26_second_half/ 前週のフルーツ餅（上海もち系）と同一候補に統合。最新調査支持を再検知した継続追跡で、新規発見には数えない。",
   "url": "https://www.asmarq.co.jp/data/gen_z_trends_26_second_half/",
-  "origin": "new",
+  "origin": "tracking",
   "category": "survey",
   "observed": "2026年下半期回顧／次期予測、回答日範囲未抽出",
   "published": "12/4",
@@ -1988,7 +1988,7 @@ const scopeScanDec=[
   "country": "日本",
   "population": "映画館動員・年代不明",
   "measurement": "全国興行通信社集計の転載",
-  "comparison": "同条件実数未取得",
+  "comparison": "週末3日：25.6万→8.7万人、−66.0%",
   "next_evidence": "実需要の同条件比較と若者属性"
  },
  {
@@ -2036,7 +2036,7 @@ const scopeScanDec=[
   "country": "日本",
   "population": "対象流通、年代未確認",
   "measurement": "国内パッケージ・DLカード・本体同梱の推計",
-  "comparison": "同条件実数未取得",
+  "comparison": "同じ7日：35295→29647本、−16.0%、2位→2位",
   "next_evidence": "実需要の同条件比較と若者属性"
  },
  {
@@ -2168,44 +2168,12 @@ const scopeScanDec=[
   "next_evidence": "実需要の同条件比較と若者属性"
  },
  {
-  "n": "フルーツ餅（上海もち系）",
-  "state": "観測不能／相対枠外",
-  "e": "今回同条件の需要比較を取得できず掲載終了。前回根拠最終確認11/29。失速や人気消失とは断定しない。",
-  "url": "https://prtimes.jp/main/html/rd/p/000000062.000082823.html",
-  "origin": "tracking",
-  "category": "https://prtimes.jp/main/html/rd/p/000000062.000082823.html",
-  "observed": "今回未取得・前回11/29",
-  "published": "最新需要未取得、前回確認11/29",
-  "checked": "2026-12-06",
-  "country": "GLOBAL音楽以外は日本",
-  "population": "媒体の対象範囲・年齢不明（若者調査は15〜29歳600名）",
-  "measurement": "本文の指標に限定",
-  "comparison": "同条件実数未取得",
-  "next_evidence": "実需要の同条件比較と若者属性"
- },
- {
   "n": "TVerのテレビ視聴",
   "state": "観測不能／相対枠外",
   "e": "今回同条件の需要比較を取得できず掲載終了。前回根拠最終確認11/29。失速や人気消失とは断定しない。",
   "url": "https://prtimes.jp/main/html/rd/p/000000542.000002492.html",
   "origin": "tracking",
   "category": "https://prtimes.jp/main/html/rd/p/000000542.000002492.html",
-  "observed": "今回未取得・前回11/29",
-  "published": "最新需要未取得、前回確認11/29",
-  "checked": "2026-12-06",
-  "country": "GLOBAL音楽以外は日本",
-  "population": "媒体の対象範囲・年齢不明（若者調査は15〜29歳600名）",
-  "measurement": "本文の指標に限定",
-  "comparison": "同条件実数未取得",
-  "next_evidence": "実需要の同条件比較と若者属性"
- },
- {
-  "n": "VIVANT（2023）",
-  "state": "観測不能／相対枠外",
-  "e": "今回同条件の需要比較を取得できず掲載終了。前回根拠最終確認11/29。失速や人気消失とは断定しない。",
-  "url": "https://play.rakuten.co.jp/static/ranking",
-  "origin": "tracking",
-  "category": "https://play.rakuten.co.jp/static/ranking",
   "observed": "今回未取得・前回11/29",
   "published": "最新需要未取得、前回確認11/29",
   "checked": "2026-12-06",
@@ -2228,7 +2196,7 @@ const scopeScanDec=[
   "country": "GLOBAL音楽以外は日本",
   "population": "媒体の対象範囲・年齢不明（若者調査は15〜29歳600名）",
   "measurement": "パネル視聴人数",
-  "comparison": "同条件実数未取得",
+  "comparison": "同じ7日パネル518→283人、3→10位、−45.4%",
   "next_evidence": "実需要の同条件比較と若者属性"
  },
  {
