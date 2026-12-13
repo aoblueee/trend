@@ -291,3 +291,9 @@ Cooling／掲載終了／tracking。国内パッケージ等48124→12084本、�
 ## 検証
 
 node weekly/2026-12-13-validation.cjs：PASS。JS構文、全6月・カテゴリ、7〜11月原配列完全同一、3/10/1、音楽10/10/5、Spotify・BGM・URL、前月比全分岐、音楽分離、証拠JSONと表示監査26行の一致を確認。前週12/6有効HTML全体も保存。公開前更新HTMLとスマホ幅の実画面は未確認。公開後PC・Pagesは確認後報告。DOMスタブを実画面確認の代替にしない。
+
+## 公開後の確認
+
+本体コミット43709378eeeceb5379f0334a302dedac8c6f1718のPages build and deploymentはsuccess。公開HTTP本文と編集HTMLのSHA256はb4c1319601e6dab9e460f8fcaa9a83b9891ff67b377d31c69d8b04e455c234f5で完全一致。PC実ブラウザー幅1348pxでページ幅一致、カードはみ出し0。7〜12月全切替、Food空表示とAll復帰、総合3行、JAPAN10→GLOBAL HOT10/EARLY5・Spotify15、Shopping84点・前月比NEW、History凡例・月目盛・3データ点を実画面で確認。更新HTML公開前とスマホ幅の実表示は未確認。
+
+既存weekly-refresh-20260919.ymlは前週同様failureで、Pagesデプロイとは別の既存不具合。今回の公開は成功。上記は本体公開確認の記録追記のみでHTML変更なし。
