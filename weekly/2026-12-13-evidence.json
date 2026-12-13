@@ -1,0 +1,885 @@
+{
+ "checked": "2026-12-13",
+ "cutoff": "2026-12-13 17:00 JST。締切までの公表資料のみ",
+ "overall": [
+  {
+   "n": "劇場版 VIVANT",
+   "c": "Video / Streaming",
+   "s": 86,
+   "v": [
+    30,
+    20,
+    20,
+    5,
+    11
+   ],
+   "w": "🚀 BREAKOUT / 巨大初動",
+   "e": "12/4〜6全国動員358.8万人、興収58.11億円で初登場1位。前作週比ではなく新作3日初動を評価。興行通信社提供の集計、転載を複数ソースに数えない。ドラマ旧作のパネル視聴も別観測で反発したが映画購入との因果・若者年代は不明。次：第2週の同じ3日と客層。確認12/13。",
+   "l": [
+    [
+     "興行通信社提供・対象週",
+     "https://eiga.com/ranking/jp"
+    ],
+    [
+     "別観測・配信パネル",
+     "https://play.rakuten.co.jp/static/ranking"
+    ]
+   ]
+  },
+  {
+   "n": "日本TikTok Shopの購買拡大",
+   "c": "SNS / Apps",
+   "s": 81,
+   "v": [
+    24,
+    18,
+    18,
+    9,
+    12
+   ],
+   "w": "🚀 MAIN / 月次追随・推計",
+   "e": "12/10公表Astream Deepの11月国内GMV推計281億円、10月153億円から+84%。中古・コレクション除外でも188億円・+38%。前回Kalodata週間推計とは別事業者・別集計窓で追随を確認し合算しない。12月第1週の市場全体値は未取得、週次加速継続とは断定しない。購入年代・返品補正は不明。確認12/13。",
+   "l": [
+    [
+     "Astream Deep・独自推計",
+     "https://prtimes.jp/main/html/rd/p/000000204.000033706.html"
+    ],
+    [
+     "前回Kalodata・別窓",
+     "https://prtimes.jp/main/html/rd/p/000000081.000167462.html"
+    ]
+   ]
+  },
+  {
+   "n": "Nintendo Switch Sports Resort",
+   "c": "Games",
+   "s": 74,
+   "v": [
+    24,
+    16,
+    19,
+    5,
+    10
+   ],
+   "w": "🚀 WATCH → MAIN / 実売反発持続",
+   "e": "国内パッケージ等推計10486→12764→16385本、同じ7日窓で2週連続増。直近+28.4%でも順位3→6位。若者の利用者成長率ではなく流通推計。DLカード・本体同梱を含む。独立需要指標の追随は未確認で多様性5/15。確認12/13。",
+   "l": [
+    [
+     "ファミ通11/30〜12/6",
+     "https://www.famitsu.com/article/202612/96837?page=1"
+    ],
+    [
+     "前週11/23〜29",
+     "https://www.famitsu.com/article/202612/96006"
+    ]
+   ]
+  }
+ ],
+ "early": [
+  [
+   "ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ",
+   "初週3機種計290188本。Switch2 156932、Switch 92907、PS5 40349。発売12/3、1・2・4位。単週の新作初動と既存作の成長を分離。次週維持・DL・若者層待ち。 確認12/13。 https://www.famitsu.com/article/202612/96837?page=1",
+   "巨大初動 WATCH"
+  ],
+  [
+   "モンスターハンターワイルズ デラックスエディション（Switch 2）",
+   "12/4発売、初週78997本で3位。シリーズ全体や他機種と混同しない。仕様・メーカー価格の照合不足でShopping保留。 確認12/13。 https://www.famitsu.com/article/202612/96837?page=1",
+   "新発売／初動待ち"
+  ],
+  [
+   "パンどろぼう",
+   "12/8トーハン児童書1・2位を含む複数作の需要を確認。前回総合6位との順位比較はカテゴリーが違うため不可。部数増減は不明。過去のアニメ・コンビニ接点は前回記録、今週新接点とファミマSKU実売は未確認。固定掲載でなく今週の書籍需要を根拠に継続。 確認12/13。 https://www.tohan.jp/wp/wp-content/uploads/2026/12/20261208.pdf",
+   "接点拡大 WATCH"
+  ],
+  [
+   "VIVANT（2023）",
+   "配信パネル視聴283→376人（+32.9%）、10→7位。前々週518人には戻らず、映画公開との同時性のみ。全国利用者増や映画からの流入と断定しない。 確認12/13。 https://play.rakuten.co.jp/static/ranking",
+   "再燃 WATCH"
+  ],
+  [
+   "ゴジラ-0.0",
+   "週末23.1万→14.9万人、3.82億→2.44億円、動員−35.5%。1→3位。高い累計と週減速を分離。 確認12/13。 https://eiga.com/ranking/jp",
+   "高水準／Cooling WATCH"
+  ],
+  [
+   "GOAT Winter 2027／ノラネコぐんだん クリスマス",
+   "12/8取次総合首位GOAT、児童書6位ノラネコぐんだんを検知。単週順位のみ、冊数・前年比は不明。季節リスト全体の成長に置換しない。 確認12/13。 https://www.tohan.jp/wp/wp-content/uploads/2026/12/20261208.pdf",
+   "新顔／季節需要 WATCH"
+  ],
+  [
+   "dadawoca／Rosaliia／taonini",
+   "FastMossを独自集計した公開記事で店舗販売数量+72%／+172%／+28%。店舗全体とSKUを分離。美容・カラコン・スクイーズの新顔として追跡、返品・価格・音源等未確認。ShoppingはSKU照合待ち。 確認12/13。 https://note.com/salon_fukuten/n/n4d942d0c56df",
+   "購買推計 WATCH"
+  ],
+  [
+   "Setlog／AI利用／SNS動画からの訪問",
+   "JTB総研11/19公表、10/16〜17調査。18〜69歳三大都市圏のスクリーニング1万、本調査旅行経験スマホ利用1030人。29歳以下女性Setlog3割超、AI関連利用全体67.5%（前年比+8.8pt）。全国若者代表値でも当週増でもない。 確認12/13。 https://www.tourism.jp/research-reports/technology-2026/",
+   "支持・実利用 WATCH／週次加速未確認"
+  ],
+  [
+   "ファミマ地域限定ホイップパン／Minecraft・ペルソナ購入企画",
+   "パン12/8、ペルソナ購入景品12/8、Minecraft企画12/15予定を公式確認。購入企画は販路・供給で実売増ではない。食品SKU購買・地域在庫は未確認。 確認12/13。 https://www.family.co.jp/campaign.html",
+   "発表／初動待ち"
+  ],
+  [
+   "コジコジ／ほっぺちゃん等12月カプセル再販",
+   "カテゴリ検索で第2週新作・再販を検知。メーカー新商品本文取得不可、販売数量なし。全国発売と店舗入荷を分離し、両国・錦糸町の在庫は未確認、表示しない。 確認12/13。 https://gashapon.jp/new/",
+   "発表／一次情報照合待ち"
+  ]
+ ],
+ "shopping": [
+  {
+   "n": "任天堂｜Nintendo Switch Sports Resort パッケージ版",
+   "cat": "Games / Switch 2",
+   "s": 84,
+   "status": "HOT",
+   "signal": "🚀 BREAKOUT / 2週連続反発",
+   "price": "¥6,980（税込・希望小売価格）",
+   "release": "2026/10/22",
+   "sub": "Switch 2専用／本体1台1〜4人・携帯モード非対応",
+   "e": "WHY NOW：10486→12764→16385本、同じ7日窓で2週連続増、直近+28.4%。順位3→6位でも本数増。全国流通推計はDLカード・本体同梱を含みパッケージSKU単独実数ではない。6980円・10/22・対応モードを任天堂本文再照合。購入年代・DL追随は不明。12/13確認。",
+   "l": [
+    [
+     "任天堂・商品仕様",
+     "https://www.nintendo.com/jp/games/switch2/aacha/products/soft.html"
+    ],
+    [
+     "ファミ通・対象週推計",
+     "https://www.famitsu.com/article/202612/96837?page=1"
+    ],
+    [
+     "前週同条件",
+     "https://www.famitsu.com/article/202611/95209"
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "japan": [
+   [
+    "君ロス",
+    "乃木坂46",
+    "🚀 BREAKOUT / Hot100 46→1位、CD736090枚。再生増とは別",
+    "FASHION",
+    "https://www.billboard-japan.com/d_news/detail/168237/2"
+   ],
+   [
+    "Yes! 東京",
+    "EBiDAN",
+    "🔥 HOT / Streaming9267759回、前週比+5.5%",
+    "UPBEAT",
+    "https://www.billboard-japan.com/d_news/detail/168229/2"
+   ],
+   [
+    "You're Under Arrest",
+    "ILLIT",
+    "🚀 BREAKOUT / Streaming6354562回、前週+10.5%",
+    "UPBEAT",
+    "https://www.billboard-japan.com/d_news/detail/168229/2"
+   ],
+   [
+    "It's Me",
+    "ILLIT",
+    "🚀 BREAKOUT / Streaming6089737回、前週+10.5%",
+    "FASHION",
+    "https://www.billboard-japan.com/d_news/detail/168229/2"
+   ],
+   [
+    "Closer",
+    "SixTONES",
+    "🚀 BREAKOUT / Streaming記事98→30位・+84.5%。Hot Shot記事16位と不一致、順位保留",
+    "MOODY",
+    "https://www.billboard-japan.com/d_news/detail/168229/2"
+   ],
+   [
+    "Dance on Christmas",
+    "BE:FIRST",
+    "🆕 HOT / DL19448件・1位、Hot Shot1位",
+    "UPBEAT",
+    "https://www.billboard-japan.com/d_news/detail/168241/2"
+   ],
+   [
+    "エバーグリーン",
+    "Official髭男dism",
+    "🆕 HOT / DL8704件・2位、Hot Shot2位",
+    "TRAVEL",
+    "https://www.billboard-japan.com/d_news/detail/168241/2"
+   ],
+   [
+    "告白",
+    "Ayumu Imazu",
+    "✨ EARLY / Streaming記事初33位。Hot Shot記事18位と不一致、順位保留",
+    "MOODY",
+    "https://www.billboard-japan.com/d_news/detail/168229/2"
+   ],
+   [
+    "Jolly Jolly",
+    "NiziU",
+    "🆕 HOT / DL2702件・8位、Hot Shot4位",
+    "VLOG",
+    "https://www.billboard-japan.com/d_news/detail/168241/2"
+   ],
+   [
+    "All I Want for Christmas Is You",
+    "Mariah Carey",
+    "♻️ REVIVAL / 国内Streaming100→61位、前週+32.1%",
+    "UPBEAT",
+    "https://www.billboard-japan.com/d_news/detail/168229/2"
+   ]
+  ],
+  "early": [
+   [
+    "Alice",
+    "Gdee",
+    "✨ EARLY / UGC日次36112、前回33277。7日成長+21.4%は別窓",
+    "AESTHETIC",
+    "https://tokchart.com/tiktok-trending-songs"
+   ],
+   [
+    "Cochita Consentida",
+    "Nico Salas",
+    "✨ EARLY / UGC日次11609、7日+38.7%。地域・年齢未確認",
+    "VLOG",
+    "https://tokchart.com/tiktok-trending-songs"
+   ],
+   [
+    "Deixa Eu Te Chamar De Meu Amor",
+    "Yasmin Sensação",
+    "✨ EARLY / 公開表NEW、UGC日次4435・7日+67.6%",
+    "TRAVEL",
+    "https://tokchart.com/tiktok-trending-songs"
+   ],
+   [
+    "Mohabbat Si Zamana Si (Female)",
+    "zunro studio",
+    "✨ EARLY / Female表記版、UGC日次46141・7日+74.8%",
+    "MOODY",
+    "https://tokchart.com/tiktok-trending-songs"
+   ],
+   [
+    "Boom Clap",
+    "Charli xcx",
+    "♻️ REVIVAL WATCH / UGC日次10262、前回28411から減。一方サイト7日+23.1%、窓を分離",
+    "UPBEAT",
+    "https://tokchart.com/tiktok-trending-songs"
+   ]
+  ],
+  "global": [
+   [
+    "Last Christmas",
+    "Wham!",
+    "♻️ REVIVAL / 44.22M・週+7.22M、Global200首位",
+    "TRAVEL",
+    "https://kworb.net/spotify/country/global_weekly.html"
+   ],
+   [
+    "All I Want for Christmas Is You",
+    "Mariah Carey",
+    "♻️ REVIVAL / 42.70M・+4.99M、UGC日次40287",
+    "UPBEAT",
+    "https://kworb.net/spotify/country/global_weekly.html"
+   ],
+   [
+    "Rockin' Around The Christmas Tree",
+    "Brenda Lee",
+    "♻️ REVIVAL / 33.51M・+6.42M",
+    "UPBEAT",
+    "https://kworb.net/spotify/country/global_weekly.html"
+   ],
+   [
+    "Jingle Bell Rock",
+    "Bobby Helms",
+    "♻️ REVIVAL / 32.34M・+6.08M",
+    "VLOG",
+    "https://kworb.net/spotify/country/global_weekly.html"
+   ],
+   [
+    "Santa Tell Me",
+    "Ariana Grande",
+    "♻️ REVIVAL / 29.43M・+4.67M",
+    "FASHION",
+    "https://kworb.net/spotify/country/global_weekly.html"
+   ],
+   [
+    "Snowman",
+    "Sia",
+    "♻️ REVIVAL / 28.90M・+4.97M",
+    "MOODY",
+    "https://kworb.net/spotify/country/global_weekly.html"
+   ],
+   [
+    "Underneath the Tree",
+    "Kelly Clarkson",
+    "♻️ REVIVAL / 28.75M・+5.22M、Global200 13→7",
+    "UPBEAT",
+    "https://kworb.net/spotify/country/global_weekly.html"
+   ],
+   [
+    "BbY WOW",
+    "KAROL G, Judeline & rusowsky",
+    "🔥 HOT / 27.59M・+0.19M、UGC日次45092",
+    "FASHION",
+    "https://kworb.net/spotify/country/global_weekly.html"
+   ],
+   [
+    "Babydoll",
+    "Jamie Miller",
+    "🔥 HOT / 23.84M・+1.18M、Shazam5位",
+    "VLOG",
+    "https://kworb.net/spotify/country/global_weekly.html"
+   ],
+   [
+    "Flower In A Hurricane",
+    "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+    "🔥 HOT / 25.43M・週−5.42M、Shazam1位。高水準・減速",
+    "AESTHETIC",
+    "https://kworb.net/spotify/country/global_weekly.html"
+   ]
+  ]
+ },
+ "analysis": [
+  [
+   "年末の消費は「初動」と「繰り返し購入」に分かれる",
+   "映画の巨大初動、新作ゲーム、既存スポーツゲームの反発は同時でも別の需要である。年末消費意欲の上昇は説明仮説を与えるが11月調査の将来意向であり今週の購入原因を立証しない。新作の次週減速と継続作の2週増を分けて検証する。"
+  ],
+  [
+   "発見型購買の拡大でも、売上の構成を見る必要がある",
+   "独立したAstream月次推計がKalodata週間拡大を追認した。一方、中古・コレクション除外で伸び率が84%から38%に変わる。市場全体を美容だけと読まず、売上増を全SKUや若者全体の増加に外挿しない。FastMossの上位品集計方法変更も比較の断絶として残す。"
+  ],
+  [
+   "映像の接点が動くほど「同じIP」の指標を混ぜない",
+   "VIVANT映画と旧作配信の反発、パンどろぼうの児童書需要をそれぞれ検知。接点の広がりは探索に役立つが動員とパネル人数と取次順位は合算不能。JTBの若年女性SNS利用は10月調査で、今週の急伸とは別の支持基盤として読む。"
+  ]
+ ],
+ "music_analysis": [
+  [
+   "JAPAN｜新規6・継続4",
+   "君ロス、Dance on Christmas、エバーグリーン、告白、Jolly Jolly、Mariahを追加。結びは8076165回へ週減、I Want You・ロックスター様・本と彗星・本当のことを言うと・クリスマスソングは相対枠外。年齢内訳・日本UGC増分・YouTube最新値未取得。Hot ShotとStreaming記事のCloser／告白の順位が不一致のため個別順位は保留し、DLや生実数と分けて扱う。"
+  ],
+  [
+   "GLOBAL HOT｜新規1・継続9・EARLY→HOT0",
+   "Kelly Clarkson追加。Spotify12/10終了週とGlobal200 12/12付で季節曲の伸びを照合。Asheは週−146892回でもSpotify6位、Cooling断定ではなく相対枠外。Flowerは週−5420153回で高水準・減速HOT、次週継続を要検証。Jamieは順位12→14でも実数増。前週EARLYから昇格0。"
+  ],
+  [
+   "GLOBAL EARLY｜新規3・継続2・昇格0",
+   "Cochita、Deixa、Mohabbat(Female)追加、AliceとBoom Clap継続。Bonitoは日次17470→13287で相対枠外、RechazameとResenhaは最新公開10曲外で観測不能。Boom Clapの日次前回比減とサイト7日成長正を混ぜない。Tokchartは第三者集計、同名音源・地域・年齢・成長定義の詳細不明。Viral／YouTube Global／Reels実数は未確認。Spotify全曲維持、GLOBAL15曲BGMタグは採点外。"
+  ]
+ ],
+ "candidates": [
+  {
+   "n": "劇場版 VIVANT",
+   "state": "🚀 BREAKOUT / 巨大初動",
+   "e": "12/4〜6全国動員358.8万人、興収58.11億円で初登場1位。前作週比ではなく新作3日初動を評価。興行通信社提供の集計、転載を複数ソースに数えない。ドラマ旧作のパネル視聴も別観測で反発したが映画購入との因果・若者年代は不明。次：第2週の同じ3日と客層。確認12/13。",
+   "url": "https://eiga.com/ranking/jp",
+   "origin": "new",
+   "category": "非音楽",
+   "observed": "12/4〜6、初日12/4",
+   "published": "12/7",
+   "checked": "2026-12-13",
+   "country": "日本",
+   "population": "媒体対象範囲・年代不明",
+   "measurement": "全国興行通信社集計・提供転載",
+   "comparison": "新作初週、前週なし",
+   "next_evidence": "同期間・同指標の実需要と若者属性の追随"
+  },
+  {
+   "n": "日本TikTok Shopの購買拡大",
+   "state": "🚀 MAIN / 月次追随・推計",
+   "e": "12/10公表Astream Deepの11月国内GMV推計281億円、10月153億円から+84%。中古・コレクション除外でも188億円・+38%。前回Kalodata週間推計とは別事業者・別集計窓で追随を確認し合算しない。12月第1週の市場全体値は未取得、週次加速継続とは断定しない。購入年代・返品補正は不明。確認12/13。",
+   "url": "https://prtimes.jp/main/html/rd/p/000000204.000033706.html",
+   "origin": "tracking",
+   "category": "非音楽",
+   "observed": "11/1〜30 vs10/1〜31",
+   "published": "12/10",
+   "checked": "2026-12-13",
+   "country": "日本",
+   "population": "媒体対象範囲・年代不明",
+   "measurement": "Astream Deep独自推計、12/2・5取得",
+   "comparison": "281億vs153億、中古等除外188億vs136億",
+   "next_evidence": "同期間・同指標の実需要と若者属性の追随"
+  },
+  {
+   "n": "Nintendo Switch Sports Resort",
+   "state": "🚀 WATCH → MAIN / 実売反発持続",
+   "e": "国内パッケージ等推計10486→12764→16385本、同じ7日窓で2週連続増。直近+28.4%でも順位3→6位。若者の利用者成長率ではなく流通推計。DLカード・本体同梱を含む。独立需要指標の追随は未確認で多様性5/15。確認12/13。",
+   "url": "https://www.famitsu.com/article/202612/96837?page=1",
+   "origin": "tracking",
+   "category": "非音楽",
+   "observed": "11/30〜12/6",
+   "published": "12/10",
+   "checked": "2026-12-13",
+   "country": "日本",
+   "population": "媒体対象範囲・年代不明",
+   "measurement": "国内パッケージ等流通推計",
+   "comparison": "10486→12764→16385本、同じ7日×3週",
+   "next_evidence": "同期間・同指標の実需要と若者属性の追随"
+  },
+  {
+   "n": "ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ",
+   "state": "巨大初動 WATCH",
+   "e": "初週3機種計290188本。Switch2 156932、Switch 92907、PS5 40349。発売12/3、1・2・4位。単週の新作初動と既存作の成長を分離。次週維持・DL・若者層待ち。",
+   "url": "https://www.famitsu.com/article/202612/96837?page=1",
+   "origin": "new",
+   "category": "非音楽",
+   "observed": "11/30〜12/6",
+   "published": "12/10",
+   "checked": "2026-12-13",
+   "country": "日本",
+   "population": "媒体対象範囲・年代不明",
+   "measurement": "流通推計、パッケージ等",
+   "comparison": "比較値未取得",
+   "next_evidence": "同期間・同指標の実需要と若者属性の追随"
+  },
+  {
+   "n": "モンスターハンターワイルズ デラックスエディション（Switch 2）",
+   "state": "新発売／初動待ち",
+   "e": "12/4発売、初週78997本で3位。シリーズ全体や他機種と混同しない。仕様・メーカー価格の照合不足でShopping保留。",
+   "url": "https://www.famitsu.com/article/202612/96837?page=1",
+   "origin": "new",
+   "category": "非音楽",
+   "observed": "11/30〜12/6",
+   "published": "12/10",
+   "checked": "2026-12-13",
+   "country": "日本",
+   "population": "媒体対象範囲・年代不明",
+   "measurement": "国内流通推計",
+   "comparison": "比較値未取得",
+   "next_evidence": "同期間・同指標の実需要と若者属性の追随"
+  },
+  {
+   "n": "パンどろぼう",
+   "state": "接点拡大 WATCH",
+   "e": "12/8トーハン児童書1・2位を含む複数作の需要を確認。前回総合6位との順位比較はカテゴリーが違うため不可。部数増減は不明。過去のアニメ・コンビニ接点は前回記録、今週新接点とファミマSKU実売は未確認。固定掲載でなく今週の書籍需要を根拠に継続。",
+   "url": "https://www.tohan.jp/wp/wp-content/uploads/2026/12/20261208.pdf",
+   "origin": "tracking",
+   "category": "非音楽",
+   "observed": "12/8調べ、集計日範囲非公表",
+   "published": "12/8",
+   "checked": "2026-12-13",
+   "country": "日本",
+   "population": "媒体対象範囲・年代不明",
+   "measurement": "取次順位、冊数非公表",
+   "comparison": "比較値未取得",
+   "next_evidence": "同期間・同指標の実需要と若者属性の追随"
+  },
+  {
+   "n": "VIVANT（2023）",
+   "state": "再燃 WATCH",
+   "e": "配信パネル視聴283→376人（+32.9%）、10→7位。前々週518人には戻らず、映画公開との同時性のみ。全国利用者増や映画からの流入と断定しない。",
+   "url": "https://play.rakuten.co.jp/static/ranking",
+   "origin": "tracking",
+   "category": "非音楽",
+   "observed": "11/30〜12/6 vs11/23〜29",
+   "published": "12/8",
+   "checked": "2026-12-13",
+   "country": "日本",
+   "population": "媒体対象範囲・年代不明",
+   "measurement": "独自リサーチパネル人数",
+   "comparison": "283→376人",
+   "next_evidence": "同期間・同指標の実需要と若者属性の追随"
+  },
+  {
+   "n": "ゴジラ-0.0",
+   "state": "高水準／Cooling WATCH",
+   "e": "週末23.1万→14.9万人、3.82億→2.44億円、動員−35.5%。1→3位。高い累計と週減速を分離。",
+   "url": "https://eiga.com/ranking/jp",
+   "origin": "tracking",
+   "category": "非音楽",
+   "observed": "12/4〜6 vs11/27〜29",
+   "published": "12/7",
+   "checked": "2026-12-13",
+   "country": "日本",
+   "population": "媒体対象範囲・年代不明",
+   "measurement": "全国興行通信社提供集計",
+   "comparison": "動員23.1万→14.9万",
+   "next_evidence": "同期間・同指標の実需要と若者属性の追随"
+  },
+  {
+   "n": "GOAT Winter 2027／ノラネコぐんだん クリスマス",
+   "state": "新顔／季節需要 WATCH",
+   "e": "12/8取次総合首位GOAT、児童書6位ノラネコぐんだんを検知。単週順位のみ、冊数・前年比は不明。季節リスト全体の成長に置換しない。",
+   "url": "https://www.tohan.jp/wp/wp-content/uploads/2026/12/20261208.pdf",
+   "origin": "new",
+   "category": "非音楽",
+   "observed": "12/8調べ",
+   "published": "12/8",
+   "checked": "2026-12-13",
+   "country": "日本",
+   "population": "媒体対象範囲・年代不明",
+   "measurement": "取次順位",
+   "comparison": "比較値未取得",
+   "next_evidence": "同期間・同指標の実需要と若者属性の追随"
+  },
+  {
+   "n": "dadawoca／Rosaliia／taonini",
+   "state": "購買推計 WATCH",
+   "e": "FastMossを独自集計した公開記事で店舗販売数量+72%／+172%／+28%。店舗全体とSKUを分離。美容・カラコン・スクイーズの新顔として追跡、返品・価格・音源等未確認。ShoppingはSKU照合待ち。",
+   "url": "https://note.com/salon_fukuten/n/n4d942d0c56df",
+   "origin": "new",
+   "category": "非音楽",
+   "observed": "11/30〜12/6",
+   "published": "12/7",
+   "checked": "2026-12-13",
+   "country": "日本",
+   "population": "媒体対象範囲・年代不明",
+   "measurement": "第三者推計の二次集計",
+   "comparison": "比較値未取得",
+   "next_evidence": "同期間・同指標の実需要と若者属性の追随"
+  },
+  {
+   "n": "Setlog／AI利用／SNS動画からの訪問",
+   "state": "支持・実利用 WATCH／週次加速未確認",
+   "e": "JTB総研11/19公表、10/16〜17調査。18〜69歳三大都市圏のスクリーニング1万、本調査旅行経験スマホ利用1030人。29歳以下女性Setlog3割超、AI関連利用全体67.5%（前年比+8.8pt）。全国若者代表値でも当週増でもない。",
+   "url": "https://www.tourism.jp/research-reports/technology-2026/",
+   "origin": "new",
+   "category": "非音楽",
+   "observed": "10/16〜17、前年比",
+   "published": "11/19",
+   "checked": "2026-12-13",
+   "country": "日本",
+   "population": "媒体対象範囲・年代不明",
+   "measurement": "ネット調査",
+   "comparison": "比較値未取得",
+   "next_evidence": "同期間・同指標の実需要と若者属性の追随"
+  },
+  {
+   "n": "ファミマ地域限定ホイップパン／Minecraft・ペルソナ購入企画",
+   "state": "発表／初動待ち",
+   "e": "パン12/8、ペルソナ購入景品12/8、Minecraft企画12/15予定を公式確認。購入企画は販路・供給で実売増ではない。食品SKU購買・地域在庫は未確認。",
+   "url": "https://www.family.co.jp/campaign.html",
+   "origin": "new",
+   "category": "非音楽",
+   "observed": "12/8〜・12/15予定",
+   "published": "ページ発表日不明",
+   "checked": "2026-12-13",
+   "country": "日本",
+   "population": "媒体対象範囲・年代不明",
+   "measurement": "公式供給・企画",
+   "comparison": "比較値未取得",
+   "next_evidence": "同期間・同指標の実需要と若者属性の追随"
+  },
+  {
+   "n": "コジコジ／ほっぺちゃん等12月カプセル再販",
+   "state": "発表／一次情報照合待ち",
+   "e": "カテゴリ検索で第2週新作・再販を検知。メーカー新商品本文取得不可、販売数量なし。全国発売と店舗入荷を分離し、両国・錦糸町の在庫は未確認、表示しない。",
+   "url": "https://gashapon.jp/new/",
+   "origin": "new",
+   "category": "非音楽",
+   "observed": "12月第2週予定",
+   "published": "未確認",
+   "checked": "2026-12-13",
+   "country": "日本",
+   "population": "媒体対象範囲・年代不明",
+   "measurement": "検索で発見、公式本文取得不可",
+   "comparison": "比較値未取得",
+   "next_evidence": "同期間・同指標の実需要と若者属性の追随"
+  },
+  {
+   "n": "グランド・セフト・オートVI",
+   "state": "Cooling／掲載終了",
+   "e": "国内パッケージ等48124→12084本、−74.9%、1→8位。同じ7日で減速。前回WATCH終了、人気消失とは断定しない。",
+   "url": "https://www.famitsu.com/article/202612/96837?page=1",
+   "origin": "tracking",
+   "category": "非音楽",
+   "observed": "11/30〜12/6",
+   "published": "12/10",
+   "checked": "2026-12-13",
+   "country": "日本",
+   "population": "媒体対象範囲・年代不明",
+   "measurement": "本文記載の指標",
+   "comparison": "48124→12084",
+   "next_evidence": "同期間・同指標の実需要と若者属性の追随"
+  },
+  {
+   "n": "雨穴の家",
+   "state": "高水準／相対枠外",
+   "e": "12/8取次総合1→7位、冊数非公表。順位低下を冊数減少率にしない。MAIN/Shopping不採用。",
+   "url": "https://www.tohan.jp/wp/wp-content/uploads/2026/12/20261208.pdf",
+   "origin": "tracking",
+   "category": "非音楽",
+   "observed": "12/8調べ",
+   "published": "12/8",
+   "checked": "2026-12-13",
+   "country": "日本",
+   "population": "媒体対象範囲・年代不明",
+   "measurement": "取次順位",
+   "comparison": "比較値未取得",
+   "next_evidence": "同期間・同指標の実需要と若者属性の追随"
+  },
+  {
+   "n": "ビリーと魔法のはじまり／お姉ちゃんの翠くん",
+   "state": "初動待ち",
+   "e": "映画新顔2位・5位を審査。ビリー3日17.4万人。初週のみ、翌週維持・年代待ち。出演歌手は総合加点しない。",
+   "url": "https://eiga.com/ranking/jp",
+   "origin": "new",
+   "category": "非音楽",
+   "observed": "12/4〜6",
+   "published": "12/7",
+   "checked": "2026-12-13",
+   "country": "日本",
+   "population": "媒体対象範囲・年代不明",
+   "measurement": "本文記載の指標",
+   "comparison": "比較値未取得",
+   "next_evidence": "同期間・同指標の実需要と若者属性の追随"
+  },
+  {
+   "n": "薬屋のひとりごと 第3期／アオのハコ Season2",
+   "state": "支持・初動待ち",
+   "e": "配信パネル薬屋861人、前回822人。アオのハコ新顔193人。実人数を全国視聴人口へ外挿しない。",
+   "url": "https://play.rakuten.co.jp/static/ranking",
+   "origin": "new",
+   "category": "非音楽",
+   "observed": "11/30〜12/6",
+   "published": "12/8",
+   "checked": "2026-12-13",
+   "country": "日本",
+   "population": "媒体対象範囲・年代不明",
+   "measurement": "本文記載の指標",
+   "comparison": "比較値未取得",
+   "next_evidence": "同期間・同指標の実需要と若者属性の追随"
+  },
+  {
+   "n": "モンスターハンターアウトランダーズ／プロ野球スピリッツＡ",
+   "state": "順位上昇／実数待ち",
+   "e": "国内App Store平均セルランで11→8、23→10位。売上金額・DL・継続利用は未確認。",
+   "url": "https://plato.9cguide.appspot.com/web_appstore_weekly.html",
+   "origin": "new",
+   "category": "非音楽",
+   "observed": "11/30〜12/6",
+   "published": "12/7",
+   "checked": "2026-12-13",
+   "country": "日本",
+   "population": "媒体対象範囲・年代不明",
+   "measurement": "ストア順位二次記録・日平均",
+   "comparison": "比較値未取得",
+   "next_evidence": "同期間・同指標の実需要と若者属性の追随"
+  },
+  {
+   "n": "ローソン購入企画／年末消費意欲",
+   "state": "予測・企画／実売待ち",
+   "e": "12/8開始の購入企画を公式確認。博報堂11/4〜5・20〜69歳1500名の12月消費意欲54.0。月次意向を当週食品購入にしない。",
+   "url": "https://www.lawson.co.jp/recommend/sale/1buy1.html",
+   "origin": "new",
+   "category": "非音楽",
+   "observed": "12/8〜企画・11/4〜5調査",
+   "published": "日付不明／11/30",
+   "checked": "2026-12-13",
+   "country": "日本",
+   "population": "媒体対象範囲・年代不明",
+   "measurement": "本文記載の指標",
+   "comparison": "比較値未取得",
+   "next_evidence": "同期間・同指標の実需要と若者属性の追随"
+  },
+  {
+   "n": "bump／ピックルボール",
+   "state": "観測不能／今週枠外",
+   "e": "前回最終確認12/6。今週の同条件実需を取得できず掲載終了。調査支持・予測・出荷の旧値を新しい加速にしない。",
+   "url": "https://www.asmarq.co.jp/data/gen_z_trends_26_second_half/",
+   "origin": "tracking",
+   "category": "非音楽",
+   "observed": "最新未取得",
+   "published": "前回12/6",
+   "checked": "2026-12-13",
+   "country": "日本",
+   "population": "媒体対象範囲・年代不明",
+   "measurement": "本文記載の指標",
+   "comparison": "比較値未取得",
+   "next_evidence": "同期間・同指標の実需要と若者属性の追随"
+  },
+  {
+   "n": "水光カラコン",
+   "state": "観測不能／今週枠外",
+   "e": "前回最終確認12/6。今週の同条件実需を取得できず掲載終了。調査支持・予測・出荷の旧値を新しい加速にしない。",
+   "url": "https://prtimes.jp/main/html/rd/p/000000006.000186598.html",
+   "origin": "tracking",
+   "category": "非音楽",
+   "observed": "最新未取得",
+   "published": "前回12/6",
+   "checked": "2026-12-13",
+   "country": "日本",
+   "population": "媒体対象範囲・年代不明",
+   "measurement": "本文記載の指標",
+   "comparison": "比較値未取得",
+   "next_evidence": "同期間・同指標の実需要と若者属性の追随"
+  },
+  {
+   "n": "上海もち系スイーツ",
+   "state": "観測不能／今週枠外",
+   "e": "前回最終確認12/6。今週の同条件実需を取得できず掲載終了。調査支持・予測・出荷の旧値を新しい加速にしない。",
+   "url": "https://www.asmarq.co.jp/data/gen_z_trends_26_second_half/",
+   "origin": "tracking",
+   "category": "非音楽",
+   "observed": "最新未取得",
+   "published": "前回12/6",
+   "checked": "2026-12-13",
+   "country": "日本",
+   "population": "媒体対象範囲・年代不明",
+   "measurement": "本文記載の指標",
+   "comparison": "比較値未取得",
+   "next_evidence": "同期間・同指標の実需要と若者属性の追随"
+  },
+  {
+   "n": "VIVANT IMMERSIVE MISSION",
+   "state": "観測不能／今週枠外",
+   "e": "前回最終確認12/6。今週の同条件実需を取得できず掲載終了。調査支持・予測・出荷の旧値を新しい加速にしない。",
+   "url": "https://prtimes.jp/main/html/rd/p/000000006.000186598.html",
+   "origin": "tracking",
+   "category": "非音楽",
+   "observed": "最新未取得",
+   "published": "前回12/6",
+   "checked": "2026-12-13",
+   "country": "日本",
+   "population": "媒体対象範囲・年代不明",
+   "measurement": "本文記載の指標",
+   "comparison": "比較値未取得",
+   "next_evidence": "同期間・同指標の実需要と若者属性の追随"
+  },
+  {
+   "n": "ミツカン｜〆鍋 ゆず塩／鶏うま塩",
+   "state": "観測不能／今週枠外",
+   "e": "前回最終確認12/6。今週の同条件実需を取得できず掲載終了。調査支持・予測・出荷の旧値を新しい加速にしない。",
+   "url": "https://www.mizkan.co.jp/file.jsp?id=2021_Renewal/files/pdf/company/newsrelease/detail/newsrelease-261204-70.pdf",
+   "origin": "tracking",
+   "category": "非音楽",
+   "observed": "最新未取得",
+   "published": "前回12/6",
+   "checked": "2026-12-13",
+   "country": "日本",
+   "population": "媒体対象範囲・年代不明",
+   "measurement": "本文記載の指標",
+   "comparison": "比較値未取得",
+   "next_evidence": "同期間・同指標の実需要と若者属性の追随"
+  },
+  {
+   "n": "Google Trends／非音楽UGC／食品POS",
+   "state": "未確認",
+   "e": "検索指数・非音楽UGC日次・SKU POSは取得できず。検索結果数や発表で代替しない。",
+   "url": "https://trends.google.com/trends/",
+   "origin": "unconfirmed",
+   "category": "非音楽",
+   "observed": "未取得",
+   "published": "不明",
+   "checked": "2026-12-13",
+   "country": "日本",
+   "population": "媒体対象範囲・年代不明",
+   "measurement": "本文記載の指標",
+   "comparison": "比較値未取得",
+   "next_evidence": "同期間・同指標の実需要と若者属性の追随"
+  },
+  {
+   "n": "ガチャ公式／YouTube／Spotify Viral",
+   "state": "取得不可・数値未取得",
+   "e": "メーカー本文取得不可。YouTube日本・GLOBALの数値、Viralは公開チャート本文なし。公式Reels日次数値未確認。",
+   "url": "https://gashapon.jp/new/",
+   "origin": "unconfirmed",
+   "category": "非音楽",
+   "observed": "未取得",
+   "published": "不明",
+   "checked": "2026-12-13",
+   "country": "日本",
+   "population": "媒体対象範囲・年代不明",
+   "measurement": "本文記載の指標",
+   "comparison": "比較値未取得",
+   "next_evidence": "同期間・同指標の実需要と若者属性の追随"
+  }
+ ],
+ "coverage": [
+  [
+   "アプリ",
+   "AppStore平均セルラン",
+   "https://plato.9cguide.appspot.com/web_appstore_weekly.html",
+   "候補あり",
+   "売上順位のみ、DL・利用数なし"
+  ],
+  [
+   "配信・テレビ",
+   "Rakuten PLAY",
+   "https://play.rakuten.co.jp/static/ranking",
+   "候補あり",
+   "パネル人数、全国視聴人口ではない"
+  ],
+  [
+   "映画・アニメ",
+   "興行通信社提供本文",
+   "https://eiga.com/ranking/jp",
+   "候補あり",
+   "首位と新顔を審査、転載は同一源"
+  ],
+  [
+   "ゲーム",
+   "ファミ通対象週",
+   "https://www.famitsu.com/article/202612/96837?page=1",
+   "候補あり",
+   "新顔DQM4・MH、Sports2週増"
+  ],
+  [
+   "書籍・絵本・漫画",
+   "トーハンPDF＋丸善カテゴリ",
+   "https://www.tohan.jp/wp/wp-content/uploads/2026/12/20261208.pdf",
+   "候補あり／一部取得不可",
+   "パン児童書・GOAT。丸善商品名抽出不完全、BOOK冊数なし"
+  ],
+  [
+   "キャラクター・ガチャ・雑貨",
+   "再販検索・メーカー",
+   "https://gashapon.jp/new/",
+   "候補あり／公式取得不可",
+   "コジコジ・ほっぺちゃん等、需要未確認"
+  ],
+  [
+   "コンビニ・外食・食品",
+   "ファミマ／ローソン公式＋FastMoss二次集計",
+   "https://www.family.co.jp/campaign.html",
+   "候補あり",
+   "購入企画とSKU実売を分離、外食実売は未確認"
+  ],
+  [
+   "ファッション・美容",
+   "FastMoss店別＋博報堂意向",
+   "https://note.com/salon_fukuten/n/n4d942d0c56df",
+   "候補あり",
+   "店舗数量増と商品単体は別"
+  ],
+  [
+   "テクノロジー",
+   "JTB定点調査",
+   "https://www.tourism.jp/research-reports/technology-2026/",
+   "候補あり",
+   "AI利用増は10月調査、週次ではない"
+  ],
+  [
+   "場所・体験",
+   "JTB旅行・SNS動画訪問",
+   "https://www.tourism.jp/research-reports/technology-2026/",
+   "候補あり",
+   "施設予約・来場週次は未確認"
+  ]
+ ],
+ "source_urls": {
+  "game": "https://www.famitsu.com/article/202612/96837?page=1",
+  "film": "https://eiga.com/ranking/jp",
+  "book": "https://www.tohan.jp/wp/wp-content/uploads/2026/12/20261208.pdf",
+  "retail": "https://prtimes.jp/main/html/rd/p/000000204.000033706.html",
+  "ugc": "https://tokchart.com/tiktok-trending-songs",
+  "spotify": "https://kworb.net/spotify/country/global_weekly.html",
+  "shazam": "https://kworb.net/charts/shazam/ww.html",
+  "bb": "https://ca.billboard.com/charts/billboard-global-200/2026-12-12",
+  "jp": "https://www.billboard-japan.com/d_news/detail/168229/2",
+  "shot": "https://www.billboard-japan.com/d_news/detail/168224/2",
+  "hot": "https://www.billboard-japan.com/d_news/detail/168237/2",
+  "dl": "https://www.billboard-japan.com/d_news/detail/168241/2",
+  "play": "https://play.rakuten.co.jp/static/ranking",
+  "jtb": "https://www.tourism.jp/research-reports/technology-2026/",
+  "fm": "https://www.family.co.jp/campaign.html",
+  "lawson": "https://www.lawson.co.jp/recommend/sale/1buy1.html",
+  "gacha": "https://gashapon.jp/new/",
+  "fast": "https://note.com/salon_fukuten/n/n4d942d0c56df",
+  "forecast": "https://www.hakuhodo.co.jp/news/newsrelease/267472/"
+ },
+ "limits": [
+  "検索比較指数・非音楽UGC日次・食品POS・若者購買年代未確認",
+  "ガチャ公式本文・地元在庫未確認",
+  "YouTube／Viral／Reels数値未確認",
+  "公開前更新HTMLの実ブラウザーとスマホ幅は未確認"
+ ]
+}
