@@ -1,0 +1,2280 @@
+{
+ "checked": "2026-12-16",
+ "cutoff": "2026-12-15 23:59 JST",
+ "edition": "臨時号・12/16未明に確認した動的な順位と価格は取得時表示",
+ "overall": [
+  {
+   "n": "ピックルボール",
+   "c": "スポーツ",
+   "v": [
+    18,
+    9,
+    14,
+    11,
+    8
+   ],
+   "s": 60,
+   "w": "参加の広がりを追認",
+   "e": "連盟登録が6月約3,300人から11月約7,000人へ。取材で判明した月単位の変化。競技志向の登録者と遊びで参加する層を分ける。 全予定に占める割合は60代が最大。20代への波及は保留。",
+   "l": [
+    [
+     "半年の練習記｜12/9",
+     "https://note.com/36pb/n/n0eef21c18b93"
+    ],
+    [
+     "初回後に道具を買った話｜12/6",
+     "https://note.com/mild_ixia1386/n/nae715d89f454"
+    ],
+    [
+     "連盟理事の取材要約｜12/11",
+     "https://picklespot.day/articles/234/"
+    ],
+    [
+     "15〜29歳の予測｜12/4",
+     "https://prtimes.jp/main/html/rd/p/000000714.000018991.html"
+    ],
+    [
+     "年代別の予定",
+     "https://prtimes.jp/main/html/rd/p/000000167.000017462.html"
+    ]
+   ]
+  },
+  {
+   "n": "タコスを食べる予定",
+   "c": "フード",
+   "v": [
+    14,
+    11,
+    14,
+    10,
+    5
+   ],
+   "s": 54,
+   "w": "年単位で伸長",
+   "e": "予定1万件あたり前年比1.66倍。最多は20代。外食と家の会は分けられない。",
+   "l": [
+    [
+     "自宅で3人の作例｜12/10",
+     "https://note.com/ni_cha_bi/n/ne5f34d49e929"
+    ],
+    [
+     "夏の手巻き例｜8/15",
+     "https://note.com/fair_poppy642/n/n5e60f46e672a"
+    ],
+    [
+     "予定の集計方法｜12/3",
+     "https://prtimes.jp/main/html/rd/p/000000167.000017462.html"
+    ],
+    [
+     "家族で楽しむ20代女性｜2025年",
+     "https://newsdig.tbs.co.jp/articles/-/2097092?page=2"
+    ]
+   ]
+  },
+  {
+   "n": "大判4コマを持って撮る",
+   "c": "写真・おでかけ",
+   "v": [
+    6,
+    16,
+    15,
+    9,
+    6
+   ],
+   "s": 52,
+   "w": "撮った後にもう一枚",
+   "e": "9月の来店千人超に、街での持ち歩きと12月の出張ブースが続いた。新店の来客数はこれから。",
+   "l": [
+    [
+     "電話で上下をつなぐ作例｜12/4",
+     "https://newsdig.tbs.co.jp/articles/-/3133050?page=2"
+    ],
+    [
+     "道玄坂の一般開店日｜12/8",
+     "https://prtimes.jp/main/html/rd/p/000000026.000167249.html"
+    ],
+    [
+     "9月の来店数｜10/2",
+     "https://prtimes.jp/main/html/rd/p/000000016.000167249.html"
+    ]
+   ]
+  },
+  {
+   "n": "ビーズのペンを仕事場へ",
+   "c": "文具・体験",
+   "v": [
+    4,
+    14,
+    13,
+    10,
+    3
+   ],
+   "s": 44,
+   "w": "使う場面を発見",
+   "e": "3月の韓国の作例、8月の親子向け取材と、12月に職場用を作った人の話。複数の場面を確認。人数の増加は未測定。",
+   "l": [
+    [
+     "三日月のペンを見る｜TBS・12/12",
+     "https://newsdig.tbs.co.jp/articles/-/3152654?display=1"
+    ],
+    [
+     "パーツ選びの写真｜るるぶ・8/7",
+     "https://kids.rurubu.jp/article/239624/"
+    ],
+    [
+     "ソウルの作例｜3/13",
+     "https://note.com/amai_eunhee/n/n175d3b256abb"
+    ]
+   ]
+  }
+ ],
+ "early": [
+  [
+   "肉にこだわる手巻きタコス会",
+   "タコスの予定全体の伸びのうち、家で作る会がどれだけ残るかは未確認。"
+  ],
+  [
+   "Fotee Camで撮り比べ",
+   "7枚のうちスマホの2枚を当てる投稿。日本の写真・ビデオ無料5位を観測。作例の再現性は未確認。"
+  ],
+  [
+   "ピックルボールの友達招待",
+   "競技登録の増加から一歩先へ。二度目に違う友人を誘うかを追う。"
+  ]
+ ],
+ "shopping": [
+  {
+   "id": "roll",
+   "n": "ローソン｜プレミアムロールケーキ とろける2層のミルクティー ／ Uchi Café×ゴディバ ショコラロールケーキ",
+   "cat": "おやつ",
+   "s": null,
+   "status": "観察",
+   "signal": "口コミ",
+   "title": "紅茶の余韻か、ガナッシュの濃さか",
+   "price": "248円 ／ 430円",
+   "amount": 248,
+   "release": "ともに12/1",
+   "sub": "紅茶は沖縄のみ279円。ショコラはチョコカスタードとガナッシュの組み合わせ。",
+   "now": "12/11のもぐナビ。紅茶は5位で11件、ショコラは1位で5件。",
+   "tip": "食後に少しずつなら、2層を一口ずつすくえる紅茶。濃いチョコを食べたい日はガナッシュ。2人で両方なら計678円。",
+   "skip": "コラボ狙いでなければ、182円差で紅茶を選ぶ理由は十分。",
+   "e": "掲載時の平均は紅茶6.0、チョコ6.2（7点満点）。件数は累計。クーポンに触れた人もいて、順位から販売数や味の優劣は読めない。",
+   "l": [
+    [
+     "今週の口コミと写真",
+     "https://mognavi.jp/news/matome/gen-pickupRanking-31792/"
+    ],
+    [
+     "紅茶の価格",
+     "https://www.lawson.co.jp/recommend/original/detail/1535007_1996.html"
+    ],
+    [
+     "ショコラの断面",
+     "https://www.lawson.co.jp/company/news/detail/1535065_2504.html"
+    ]
+   ]
+  },
+  {
+   "id": "cheek",
+   "n": "minum｜ミニュム ラブデュアルチーク",
+   "cat": "メイク",
+   "s": null,
+   "status": "観察",
+   "signal": "口コミ",
+   "title": "白を何割混ぜるか、自分で決める",
+   "price": "880円",
+   "amount": 880,
+   "release": "10月中旬",
+   "sub": "01 ラブミルク、02 ももミルク、03 モカミルク。血色カラーとピンクホワイトの2色入り。",
+   "now": "12/8発表のLIPSコスメ部門3位。淡く調整できる2色に反応。",
+   "tip": "色が濃く出やすい人は、ブラシをまず白側へ。次に色を少しだけ足す。2色を混ぜたときと重ねたときの差を手元で比べたい。",
+   "skip": "ラメの光でつやを足したいなら見送り。こちらはノンパールのマット。",
+   "e": "12月賞は10/20〜11/19にクチコミのあった全13,312品が対象。集計対象の投稿には提供等の影響もありうる。12月の販売個数は不明。",
+   "l": [
+    [
+     "3色の写真｜公式",
+     "https://minum-cosme.com/products/love-dual-cheek"
+    ],
+    [
+     "発売時期・色名",
+     "https://maquia.hpplus.jp/cosme/178937/"
+    ],
+    [
+     "LIPSの選出理由",
+     "https://prtimes.jp/main/html/rd/p/000000336.000018721.html"
+    ]
+   ]
+  },
+  {
+   "id": "wax",
+   "n": "あとりえほのか｜2027年新春 シーリングワックス・スタンプ福袋",
+   "cat": "紙・手芸",
+   "s": 58,
+   "status": "確認",
+   "signal": "予約順位",
+   "title": "封をするたびに、違う紋章を押す",
+   "price": "7,500円",
+   "amount": 7500,
+   "release": "予約品。Yahoo!店は12/2 20時から",
+   "sub": "Yahoo!店の商品コード fuk-0077。真鍮のスタンプ7個、ワックス、道具入り。12月末〜1月上旬から順次発送予定。",
+   "now": "12/9更新、楽天の手帳・ノート・紙製品で予約品が週間7位。",
+   "tip": "すでに封蝋を試して、相手ごとに印を替えたい人向き。色をひとつに統一して、柄だけ変えると自分の便箋がシリーズになる。",
+   "skip": "クリスマス交換会には間に合わない。柄を指定したい人や、一通だけ包みたい人にも割高。",
+   "e": "11/30〜12/6の楽天内順位。予約台数は非公表。両店で同名・同価格を確認。内容と発送条件はYahoo!店の表示で、楽天の決済条件は別。",
+   "l": [
+    [
+     "箱の中身・納期",
+     "https://store.shopping.yahoo.co.jp/atelierhonoka/fuk-0077.html"
+    ],
+    [
+     "楽天の週間表",
+     "https://ranking.rakuten.co.jp/weekly/111142/"
+    ]
+   ]
+  },
+  {
+   "id": "comb",
+   "n": "無印良品｜頭皮のマッサージもできるブナ材ヘアコーム",
+   "cat": "ヘアケア",
+   "s": null,
+   "status": "観察",
+   "signal": "口コミ",
+   "title": "ポーチの中の、たった8cmの木のくし",
+   "price": "548円",
+   "amount": 548,
+   "release": "初回発売日未確認",
+   "sub": "約8cm。ローソンの無印良品取扱店向け。一部店舗、ナチュラルローソンは対象外。",
+   "now": "12/8発表のLIPSヘアケア部門1位。ローソン限定品が浮上。",
+   "tip": "前髪を直すたび、丸い背の部分も手に当たる。持ち物を減らしたいなら、くしと丸みのある木の道具を一つにできる。",
+   "skip": "ロングヘア全体を急いでとかすなら、手持ちの大きなブラシが便利。店舗ごとの在庫は未確認。",
+   "e": "前年からの累計人気とは分け、今回は10/20〜11/19対象の月間選出を確認。チークと同じ集計元。売り切れの声から個数は推定しない。",
+   "l": [
+    [
+     "実寸・価格｜ローソン",
+     "https://mldata.lawson.co.jp/recommend/original/detail/1510040_1996.html"
+    ],
+    [
+     "使った人の写真",
+     "https://ameblo.jp/blancbonbon/entry-12964250195.html"
+    ],
+    [
+     "LIPSヘアケア",
+     "https://prtimes.jp/main/html/rd/p/000000336.000018721.html"
+    ]
+   ]
+  },
+  {
+   "id": "mule",
+   "n": "adidas｜グランドコート ミュール",
+   "cat": "靴",
+   "s": null,
+   "status": "観察",
+   "signal": "日別順位",
+   "title": "スウェットの裾から、毛足をのぞかせる",
+   "price": "9,350円",
+   "amount": 9350,
+   "release": "国内9月展開と報道。グレーの発売日は未確認",
+   "sub": "写真の型はJS4999、GREY / GREY / SILV。ABC-MARTのZOZO掲載価格。楽天のランクイン店は11,400円表示。",
+   "now": "12/14の楽天ミュール部門7位に同モデル。グレーは別の売場で完売表示。",
+   "tip": "細身パンツより、少し裾がたまるスウェットで。靴のふちだけ見せると、ゆるい部屋着感を足元のアクセントにできる。",
+   "skip": "かかとが固定される靴で歩きたい日には不向き。グレーの在庫を目当てに出かける前に確認を。",
+   "e": "12/13掲載の取材記事に着用例。12/15更新の日別表はモデル名まで一致し、色別の販売点数は不明。冬の気温、取扱量の影響も受ける。",
+   "l": [
+    [
+     "グレーの写真",
+     "https://zozo.jp/shop/abc-mart/goods/111010775/"
+    ],
+    [
+     "楽天のミュール日別表",
+     "https://ranking.rakuten.co.jp/daily/304095/"
+    ],
+    [
+     "着こなしの取材",
+     "https://newsdig.tbs.co.jp/articles/-/3146806?page=2"
+    ],
+    [
+     "9月発売の取材",
+     "https://newsdig.tbs.co.jp/articles/-/3146806?display=1"
+    ]
+   ]
+  },
+  {
+   "id": "camera",
+   "n": "KODAK｜PIXPRO C1 ブラウン",
+   "cat": "カメラ",
+   "s": null,
+   "status": "観察",
+   "signal": "実売順位",
+   "title": "自撮りのときだけ、画面をくるり",
+   "price": "16,980円〜",
+   "amount": 16980,
+   "release": "2025/6/21",
+   "sub": "C1BN。2.8型の画面が180度回転。価格.comの確認時の税込最安表示。送料・在庫・最終支払額は別。",
+   "now": "BCNの直近確認週で茶が3位、黒が2位。11月の月間でも茶は2位。",
+   "tip": "誰か一人がずっと撮影係になる旅行に。自分も入った構図を画面で決めたら、同じ場所で撮影係を交代してみて。",
+   "skip": "色味だけが目当てなら、まず今のスマホで同じ構図を。別にカメラを持ち歩く理由が欲しい。",
+   "e": "BCNの11/30〜12/6の実売順位と11月月間。週・月で窓が違うため、茶が後退したとも黒が急増したとも言えない。台数・購入者年代は不明。 別集計のヨドバシ11月下期でも、色をまとめたC1が8位。",
+   "l": [
+    [
+     "画面の仕様・価格",
+     "https://kakaku.com/item/K0001696087/spec/"
+    ],
+    [
+     "BCNの週間実売",
+     "https://www.bcnretail.com/ranking/weekly/contents_type=163"
+    ],
+    [
+     "11月月間の参照先",
+     "https://www.bcnretail.com/ranking/monthly/contents_type=192"
+    ],
+    [
+     "ヨドバシの11月下期",
+     "https://getnavi.jp/capa/news/512019/"
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "japan": [
+   [
+    "告白",
+    "Ayumu Imazu",
+    "新曲が浮上。国内速報4位、Spotify日次5位の293,101回。",
+    "",
+    "https://kworb.net/spotify/country/jp_daily.html",
+    "https://open.spotify.com/track/5oqqAXPyGPmDJvAhE2YRNg"
+   ],
+   [
+    "Yes! 東京",
+    "EBiDAN（9組参加版）",
+    "首位継続。3日速報3,671,509回。YouTubeのUGC指標も4週連続首位。",
+    "",
+    "https://www.billboard-japan.com/d_news/detail/168349/2",
+    "https://open.spotify.com/track/7L1UsUbSqowTKwrgT0v8AS"
+   ],
+   [
+    "結び",
+    "Ayumu Imazu",
+    "再選。日次2位、366,930回。同じ歌手の新旧2曲が国内速報4位以内。",
+    "",
+    "https://kworb.net/spotify/country/jp_daily.html",
+    "https://open.spotify.com/track/2j0mQg77Ivev2aIksyiiqc"
+   ],
+   [
+    "You're Under Arrest",
+    "ILLIT",
+    "配信上位。韓国語表記は「체포하겠어」。国内速報5位、Spotify日次8位。",
+    "",
+    "https://kworb.net/spotify/country/jp_daily.html",
+    "https://open.spotify.com/track/30T1Q5lsYzCEKzifUWwFWM"
+   ],
+   [
+    "It's Me",
+    "ILLIT",
+    "投稿で再浮上。YouTubeのUGC指標で41位から17位。国内速報7位。",
+    "",
+    "https://magazine.tunecore.co.jp/news/669131/",
+    "https://open.spotify.com/track/1D5L58KLBbceOynTP4DQnY"
+   ],
+   [
+    "好きすぎて滅！",
+    "M!LK",
+    "再選。高校生の年間調査1位、YouTubeのUGC指標10位から8位。",
+    "",
+    "https://magazine.tunecore.co.jp/news/669131/",
+    "https://open.spotify.com/track/0vDqNzQqEhl7boeRS3Joli"
+   ],
+   [
+    "クリスマスソング",
+    "back number",
+    "季節の再浮上。日次6位、前日比＋9,168回。国内速報も10位。",
+    "",
+    "https://kworb.net/spotify/country/jp_daily.html",
+    "https://open.spotify.com/track/5P8ZvBQoCrujjNcLAxO3Su"
+   ],
+   [
+    "ヒロイン",
+    "back number",
+    "冬の再聴候補。日次7位、277,945回。前日比＋15,235回。",
+    "",
+    "https://kworb.net/spotify/country/jp_daily.html",
+    "https://open.spotify.com/track/3hBAYbAECEix9raaTq8S3H"
+   ],
+   [
+    "しわあわせ",
+    "Vaundy",
+    "高水準。日次3位、329,893回。国内速報6位と両方で上位。",
+    "",
+    "https://kworb.net/spotify/country/jp_daily.html",
+    "https://open.spotify.com/track/4GvJskA0Jn4NorP2YWxuaf"
+   ],
+   [
+    "ブルーアンバー",
+    "back number",
+    "ロングヒット。日次4位、293,290回。前日比＋677回と横ばいに近い。",
+    "",
+    "https://kworb.net/spotify/country/jp_daily.html",
+    "https://open.spotify.com/track/35MeePbBnryubkVG0v8GbI"
+   ]
+  ],
+  "early": [
+   [
+    "Cochita Consentida",
+    "Nico Salas",
+    "投稿増。11,609 → 19,228本／日。サイトの7日成長＋88.5%。",
+    "料理の手元",
+    "https://tokchart.com/tiktok-trending-songs",
+    "https://open.spotify.com/search/Cochita%20Consentida%20Nico%20Salas"
+   ],
+   [
+    "Me Gan Gan",
+    "EF Moon",
+    "初選出。41,045本／日、7日成長＋68.0%。音源名は集計表の表記。",
+    "リズムで切替",
+    "https://tokchart.com/tiktok-trending-songs",
+    "https://open.spotify.com/track/11FIkIgmpU9IViyh7li1gZ"
+   ],
+   [
+    "Boom Clap",
+    "Charli xcx",
+    "再燃候補。10,262 → 34,576本／日。7日成長＋39.5%。",
+    "友達との再会",
+    "https://tokchart.com/tiktok-trending-songs",
+    "https://open.spotify.com/track/0mA09HEi4yamNQzY8836D6"
+   ],
+   [
+    "Deixa Eu Te Chamar De Meu Amor",
+    "Yasmin Sensação",
+    "増加。4,435 → 5,149本／日。7日成長＋69.1%。",
+    "旅先の一日",
+    "https://tokchart.com/tiktok-trending-songs",
+    "https://open.spotify.com/track/2Okv2subQINGqPkIkF8mZO"
+   ],
+   [
+    "Alice",
+    "Gdee",
+    "日次は36,112 → 19,866本へ減速。別集計の7日成長は＋35.6%。",
+    "夜の散歩",
+    "https://tokchart.com/tiktok-trending-songs",
+    "https://open.spotify.com/search/Alice%20Gdee"
+   ]
+  ],
+  "global": [
+   [
+    "VOGUE",
+    "Don Toliver feat. Tame Impala & FKA twigs",
+    "初週21位、19,975,244回。13日の日次は48位で初動の後は鈍化。",
+    "夜の街",
+    "https://kworb.net/spotify/country/global_weekly.html",
+    "https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF"
+   ],
+   [
+    "Stop The Wedding!",
+    "Ashe",
+    "再選。週間6位、前週比−146,892回。Shazam世界10位にも残る。",
+    "旅の終わり",
+    "https://kworb.net/spotify/country/global_weekly.html",
+    "https://open.spotify.com/track/7MOO89Qv9AV7VZkt5mcqA8"
+   ],
+   [
+    "Flower In A Hurricane",
+    "Justice, Tame Impala, SZA, King Gizzard & The Lizard Wizard",
+    "Shazam世界1位。週間再生は−5,420,153回、日次16位。検索と再生で差。",
+    "景色の切替",
+    "https://www.shazam.com/charts/top-200/world",
+    "https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO"
+   ],
+   [
+    "BbY WOW",
+    "KAROL G, Judeline & rusowsky",
+    "Shazam世界2位。日次14位、3,488,760回。曲を探す動きが強い。",
+    "着替え",
+    "https://kworb.net/spotify/country/global_daily.html",
+    "https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr"
+   ],
+   [
+    "Babydoll",
+    "Jamie Miller",
+    "週間＋1,178,773回。日次は22位へ後退してもShazam世界5位。",
+    "夕景",
+    "https://kworb.net/spotify/country/global_weekly.html",
+    "https://open.spotify.com/track/1o9mAOmNm3wT2NdyGV1Ard"
+   ],
+   [
+    "Last Christmas",
+    "Wham!",
+    "季節の首位。日次7,426,754回。Tokchartでも4位。",
+    "街の灯り",
+    "https://kworb.net/spotify/country/global_daily.html",
+    "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78"
+   ],
+   [
+    "All I Want for Christmas Is You",
+    "Mariah Carey",
+    "日次2位、7,140,086回。Tokchartでも2位。",
+    "集まる瞬間",
+    "https://kworb.net/spotify/country/global_daily.html",
+    "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn"
+   ],
+   [
+    "Rockin' Around The Christmas Tree",
+    "Brenda Lee",
+    "日次3位へ。前日比−390,775回で、順位上昇と再生減が同居。",
+    "部屋の飾り付け",
+    "https://kworb.net/spotify/country/global_daily.html",
+    "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97"
+   ],
+   [
+    "Jingle Bell Rock",
+    "Bobby Helms",
+    "日次4位。週間は＋6,082,116回で、週では季節需要が拡大。",
+    "お菓子作り",
+    "https://kworb.net/spotify/country/global_daily.html",
+    "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya"
+   ],
+   [
+    "Santa Tell Me",
+    "Ariana Grande",
+    "日次5位、4,997,591回。週間でも5位。",
+    "冬の支度",
+    "https://kworb.net/spotify/country/global_daily.html",
+    "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb"
+   ]
+  ]
+ },
+ "analysis": [
+  [
+   "飾った後、どこに連れていく？",
+   "ペンは会社へ、4コマ写真は街へ。使う場所が変わると、同じものにもう一度出番が来る。ただし、ぬいを持って出かけるのが楽しかった人も、すでにバッグに入れなくなったと書く。次は一度の撮影の後も繰り返しているかを見たい。"
+  ],
+  [
+   "贈り方がひとり歩きする",
+   "本を選んで贈る遊びが、包装だけまねるところまで来た。封蝋の福袋にも予約の動きがある。ただし発送は年末以降で、今の交換会のために売れたとは考えにくい。"
+  ],
+  [
+   "買い物の勢いは店ごとに違う",
+   "同じ動画通販でホビー店の推計数量は増え、美容店は減った。市場の売上額、店別の点数、個別商品の評判は別の問いに答える。年末の贈答期を過ぎても続く動きかを見ていく。"
+  ]
+ ],
+ "moves": [
+  {
+   "n": "ピックルボール",
+   "tag": "参加の広がりを追認",
+   "d": "新規掲載",
+   "why": "連盟登録が6月約3,300人から11月約7,000人へ。取材で判明した月単位の変化。競技志向の登録者と遊びで参加する層を分ける。"
+  },
+  {
+   "n": "タコスを食べる予定",
+   "tag": "年単位で伸長",
+   "d": "新規掲載",
+   "why": "予定1万件あたり前年比1.66倍。最多は20代。外食と家の会は分けられない。"
+  },
+  {
+   "n": "大判4コマを持って撮る",
+   "tag": "撮った後にもう一枚",
+   "d": "新規掲載",
+   "why": "9月の来店千人超に、街での持ち歩きと12月の出張ブースが続いた。新店の来客数はこれから。"
+  },
+  {
+   "n": "ビーズのペンを仕事場へ",
+   "tag": "使う場面を発見",
+   "d": "新規掲載",
+   "why": "3月の韓国の作例、8月の親子向け取材と、12月に職場用を作った人の話。複数の場面を確認。人数の増加は未測定。"
+  },
+  {
+   "n": "劇場版 VIVANT",
+   "tag": "初週の反動",
+   "d": "86 → 選外",
+   "why": "同じ3日間の動員が358.8万人から149.5万人へ。首位のまま58.3%減。"
+  },
+  {
+   "n": "日本TikTok Shopの購買拡大",
+   "tag": "検証欄へ",
+   "d": "81 → 選外",
+   "why": "店舗ごとの増減が分かれた。今週の総額と前月推計の比較はできない。"
+  },
+  {
+   "n": "Nintendo Switch Sports Resort",
+   "tag": "次の週報待ち",
+   "d": "74 → 保留",
+   "why": "12/6終了週以降の同条件の本数は未確認。下落扱いしない。"
+  }
+ ],
+ "music_transitions": {
+  "japan": {
+   "in": [
+    "結び",
+    "好きすぎて滅！",
+    "クリスマスソング",
+    "ヒロイン",
+    "しわあわせ",
+    "ブルーアンバー"
+   ],
+   "out": [
+    "君ロス",
+    "Closer",
+    "Dance on Christmas",
+    "エバーグリーン",
+    "Jolly Jolly",
+    "All I Want for Christmas Is You"
+   ],
+   "stay": [
+    "告白",
+    "Yes! 東京",
+    "You're Under Arrest",
+    "It's Me"
+   ]
+  },
+  "early": {
+   "in": [
+    "Me Gan Gan"
+   ],
+   "out": [
+    "Mohabbat Si Zamana Si (Female)"
+   ],
+   "stay": [
+    "Cochita Consentida",
+    "Boom Clap",
+    "Deixa Eu Te Chamar De Meu Amor",
+    "Alice"
+   ]
+  },
+  "global": {
+   "in": [
+    "VOGUE",
+    "Stop The Wedding!"
+   ],
+   "out": [
+    "Snowman",
+    "Underneath the Tree"
+   ],
+   "stay": [
+    "Flower In A Hurricane",
+    "BbY WOW",
+    "Babydoll",
+    "Last Christmas",
+    "All I Want for Christmas Is You",
+    "Rockin' Around The Christmas Tree",
+    "Jingle Bell Rock",
+    "Santa Tell Me"
+   ]
+  },
+  "promoted": []
+ },
+ "music_sources": [
+  [
+   "国内3日速報",
+   "https://www.billboard-japan.com/d_news/detail/168349/2"
+  ],
+  [
+   "YouTube投稿指標",
+   "https://magazine.tunecore.co.jp/news/669131/"
+  ],
+  [
+   "高校生200人",
+   "https://www.oricon.co.jp/pressrelease/3110295/"
+  ],
+  [
+   "Spotify日本",
+   "https://kworb.net/spotify/country/jp_daily.html"
+  ],
+  [
+   "世界・日次",
+   "https://kworb.net/spotify/country/global_daily.html"
+  ],
+  [
+   "世界・週次",
+   "https://kworb.net/spotify/country/global_weekly.html"
+  ],
+  [
+   "Shazam",
+   "https://www.shazam.com/charts/top-200/world"
+  ],
+  [
+   "TikTok集計",
+   "https://tokchart.com/tiktok-trending-songs"
+  ]
+ ],
+ "candidates": [
+  {
+   "id": "beaded-pen",
+   "n": "ビーズのペンを会社に置く",
+   "aliases": [
+    "ボールペンデコ",
+    "ビーズペン"
+   ],
+   "origin": "new",
+   "route": "20代＋作った→街頭取材→制作記",
+   "first_seen": "2026-12-16",
+   "first_published": "2026-12-16",
+   "checked": "2026-12-16",
+   "observed": "2026/3/13、8/7、12/9放送・12/12掲載",
+   "population": "20代女性2人への取材。前後半不明",
+   "evidence": [
+    {
+     "label": "三日月のペンを見る｜TBS・12/12",
+     "url": "https://newsdig.tbs.co.jp/articles/-/3152654?display=1"
+    },
+    {
+     "label": "パーツ選びの写真｜るるぶ・8/7",
+     "url": "https://kids.rurubu.jp/article/239624/"
+    },
+    {
+     "label": "ソウルの作例｜3/13",
+     "url": "https://note.com/amai_eunhee/n/n175d3b256abb"
+    }
+   ],
+   "url": "https://newsdig.tbs.co.jp/articles/-/3152654?display=1",
+   "state": "巻頭",
+   "e": "2人が制作。1人は職場に置く意向。",
+   "alternative": "観光の一回体験・親子向けも成立",
+   "forecast": "別の人が実際に勤務中に使い続ける記録または別店で職場用の購入が出るか。親子向けだけなら用途拡大を保留。",
+   "checkpoints": [
+    "2026-12-23",
+    "2026-12-30",
+    "2027-01-13"
+   ],
+   "due": "2026-12-23",
+   "result": "初回観測。先行期間未測定",
+   "country": "日本",
+   "first_seen_basis": "今回の探索日",
+   "next_evidence": "別の人が実際に勤務中に使い続ける記録または別店で職場用の購入が出るか。親子向けだけなら用途拡大を保留。"
+  },
+  {
+   "id": "plush-caption",
+   "n": "ぬいの性格を友達と考える",
+   "aliases": [
+    "ぬい撮り",
+    "推シロー"
+   ],
+   "origin": "new",
+   "route": "ぬい活調査→日記から行動を抽出",
+   "first_seen": "2026-12-16",
+   "first_published": "2026-12-16",
+   "checked": "2026-12-16",
+   "observed": "2025/11/19取材。2026/9/11〜16調査・12/7公表。12/2、5、9の日記",
+   "population": "過去の20代女性の撮影例と、所持の20代女性クロス。投稿の属性不明",
+   "evidence": [
+    {
+     "label": "すしと手縫いのぬい｜12/9",
+     "url": "https://note.com/underchainmail/n/nb1fb18c31fe9"
+    },
+    {
+     "label": "草津で撮った一枚｜12/5",
+     "url": "https://note.com/noble_cedum2796/n/nc62a40d65633"
+    },
+    {
+     "label": "カフェでの集合写真｜12/2",
+     "url": "https://note.com/no_money_ota/n/n73d2238f5621"
+    },
+    {
+     "label": "年代別の調査｜12/7",
+     "url": "https://prtimes.jp/main/html/rd/p/000000236.000007396.html"
+    },
+    {
+     "label": "霧の登山道で撮った一枚｜2025年",
+     "url": "https://eeo.today/store/101/user_data/ota_interview01"
+    }
+   ],
+   "url": "https://note.com/underchainmail/n/nb1fb18c31fe9",
+   "state": "特集",
+   "e": "すしの選択と湯畑の表情。同行者・受取人が解釈。",
+   "alternative": "友達同士の個別会話。継続しなかった記述あり",
+   "forecast": "別の旅行や食事で友達が表情・セリフを決める具体例を2件探す。",
+   "checkpoints": [
+    "2026-12-23",
+    "2026-12-30",
+    "2027-01-13"
+   ],
+   "due": "2026-12-23",
+   "result": "初回観測。先行期間未測定",
+   "country": "日本",
+   "first_seen_basis": "今回の探索日",
+   "next_evidence": "別の旅行や食事で友達が表情・セリフを決める具体例を2件探す。"
+  },
+  {
+   "id": "mega-four",
+   "n": "大判を持つ姿も撮る",
+   "aliases": [
+    "メガ写真",
+    "XL PHOTO STUDIO"
+   ],
+   "origin": "new",
+   "route": "写真の撮り方→取材と運営",
+   "first_seen": "2026-12-16",
+   "first_published": "2026-12-16",
+   "checked": "2026-12-16",
+   "observed": "9月来店・10/2発表、12/4取材記事、12/5出張・12/8発表",
+   "population": "大学生・10代。運営人数は年齢混合",
+   "evidence": [
+    {
+     "label": "電話で上下をつなぐ作例｜12/4",
+     "url": "https://newsdig.tbs.co.jp/articles/-/3133050?page=2"
+    },
+    {
+     "label": "道玄坂の一般開店日｜12/8",
+     "url": "https://prtimes.jp/main/html/rd/p/000000026.000167249.html"
+    },
+    {
+     "label": "9月の来店数｜10/2",
+     "url": "https://prtimes.jp/main/html/rd/p/000000016.000167249.html"
+    }
+   ],
+   "url": "https://newsdig.tbs.co.jp/articles/-/3133050?page=2",
+   "state": "特集",
+   "e": "59×21cmを透明バッグで携行。",
+   "alternative": "新店の招待、出張、供給増",
+   "forecast": "12/19一般開店後に招待を除く複数組が写真を持ち再撮影するか。",
+   "checkpoints": [
+    "2026-12-23",
+    "2026-12-30",
+    "2027-01-13"
+   ],
+   "due": "2026-12-20",
+   "result": "初回観測。先行期間未測定",
+   "country": "日本",
+   "first_seen_basis": "今回の探索日",
+   "next_evidence": "12/19一般開店後に招待を除く複数組が写真を持ち再撮影するか。"
+  },
+  {
+   "id": "book-pocket",
+   "n": "ブックデートの包装を借りる",
+   "aliases": [
+    "Book Date",
+    "ブックデート"
+   ],
+   "origin": "new",
+   "route": "友達＋交換→プレゼント日記",
+   "first_seen": "2026-12-16",
+   "first_published": "2026-12-16",
+   "checked": "2026-12-16",
+   "observed": "11/24年次記事、11/27、12/7×2",
+   "population": "属性不明",
+   "evidence": [
+    {
+     "label": "友達から受け取った日｜12/7",
+     "url": "https://note.com/hapiota/n/n4df4896540b1"
+    },
+    {
+     "label": "本を入れなかった例｜12/7",
+     "url": "https://note.com/mytomaday/n/n2040a48b86fd"
+    },
+    {
+     "label": "誕生日の包み｜11/27",
+     "url": "https://note.com/asaminnnn/n/nf19a59dfbec1"
+    },
+    {
+     "label": "折り返しの写真｜LIMO",
+     "url": "https://limo.media/articles/-/146586?page=1"
+    },
+    {
+     "label": "年次振り返り",
+     "url": "https://prtimes.jp/main/html/rd/p/000000186.000044523.html"
+    }
+   ],
+   "url": "https://note.com/hapiota/n/n4df4896540b1",
+   "state": "特集",
+   "e": "本を贈る習慣の包装だけを交換会へ移した1例。",
+   "alternative": "クリスマスの季節需要",
+   "forecast": "年明けに本以外のギフトで同様の包みが複数出るか。",
+   "checkpoints": [
+    "2026-12-23",
+    "2026-12-30",
+    "2027-01-13"
+   ],
+   "due": "2027-01-13",
+   "result": "初回観測。先行期間未測定",
+   "country": "日本",
+   "first_seen_basis": "今回の探索日",
+   "next_evidence": "年明けに本以外のギフトで同様の包みが複数出るか。"
+  },
+  {
+   "id": "taco-table",
+   "n": "手巻きタコス会",
+   "aliases": [
+    "タコパ",
+    "タコスパーティー"
+   ],
+   "origin": "new",
+   "route": "既報の検証→予定データ→友達と作る記録",
+   "first_seen": "2026-12-16",
+   "first_published": "2026-12-16",
+   "checked": "2026-12-16",
+   "observed": "2025/8/8、2026/8/15、12/3公表・11/3締め、12/10",
+   "population": "タコスは20代で最多。性別不明",
+   "evidence": [
+    {
+     "label": "自宅で3人の作例｜12/10",
+     "url": "https://note.com/ni_cha_bi/n/ne5f34d49e929"
+    },
+    {
+     "label": "夏の手巻き例｜8/15",
+     "url": "https://note.com/fair_poppy642/n/n5e60f46e672a"
+    },
+    {
+     "label": "予定の集計方法｜12/3",
+     "url": "https://prtimes.jp/main/html/rd/p/000000167.000017462.html"
+    },
+    {
+     "label": "家族で楽しむ20代女性｜2025年",
+     "url": "https://newsdig.tbs.co.jp/articles/-/2097092?page=2"
+    }
+   ],
+   "url": "https://note.com/ni_cha_bi/n/ne5f34d49e929",
+   "state": "次の芽",
+   "e": "タコスの予定は全予定1万件あたり前年比1.66倍。自宅での具体例あり。",
+   "alternative": "新店・外食の予定、忘年会",
+   "forecast": "年明けに別のグループで自宅開催例が複数出なければ家庭での定着は保留。",
+   "checkpoints": [
+    "2026-12-23",
+    "2026-12-30",
+    "2027-01-13"
+   ],
+   "due": "2027-01-13",
+   "result": "初回観測。先行期間未測定",
+   "country": "日本",
+   "first_seen_basis": "今回の探索日",
+   "next_evidence": "年明けに別のグループで自宅開催例が複数出なければ家庭での定着は保留。"
+  },
+  {
+   "id": "guess-cam",
+   "n": "スマホ撮影を当てる",
+   "aliases": [
+    "Fotee Cam",
+    "GRモード"
+   ],
+   "origin": "new",
+   "route": "写真無料チャート→比較投稿の収録とApp Storeレビュー",
+   "first_seen": "2026-12-16",
+   "first_published": "2026-12-16",
+   "checked": "2026-12-16",
+   "observed": "12/8投稿、12/16確認時のチャートとレビュー",
+   "population": "属性不明",
+   "evidence": [
+    {
+     "label": "元の7枚｜X",
+     "url": "https://x.com/xqu__n/status/2130242222578921717"
+    },
+    {
+     "label": "比較の記録｜12/8",
+     "url": "https://imabazu.com/p/2130242222578921717/"
+    },
+    {
+     "label": "日本の無料写真アプリ順",
+     "url": "https://apps.apple.com/jp/iphone/charts/6008?chart=top-free"
+    },
+    {
+     "label": "使用者レビュー",
+     "url": "https://apps.apple.com/jp/app/fotee-cam/id6746353945?platform=watch&see-all=reviews"
+    }
+   ],
+   "url": "https://x.com/xqu__n/status/2130242222578921717",
+   "state": "次の芽",
+   "e": "写真・ビデオ無料5位と7枚の出題。",
+   "alternative": "同一投稿の転載。広告性・撮影条件不明",
+   "forecast": "別の撮影者2人が条件を出して比較するか。",
+   "checkpoints": [
+    "2026-12-23",
+    "2026-12-30",
+    "2027-01-13"
+   ],
+   "due": "2026-12-23",
+   "result": "初回観測。先行期間未測定",
+   "country": "日本",
+   "first_seen_basis": "今回の探索日",
+   "next_evidence": "別の撮影者2人が条件を出して比較するか。"
+  },
+  {
+   "id": "pickle-friends",
+   "n": "ピックルボールの再招待",
+   "aliases": [
+    "ピックルボール"
+   ],
+   "origin": "tracking",
+   "route": "前号→連盟理事取材・体験者・予定データ",
+   "first_seen": "2026-12-06",
+   "first_published": "2026-12-06",
+   "checked": "2026-12-16",
+   "observed": "12/3、4、6、9、11。連盟値は6月と11月",
+   "population": "15〜29歳男女600人の予測と全年代の登録、予定を分離",
+   "evidence": [
+    {
+     "label": "半年の練習記｜12/9",
+     "url": "https://note.com/36pb/n/n0eef21c18b93"
+    },
+    {
+     "label": "初回後に道具を買った話｜12/6",
+     "url": "https://note.com/mild_ixia1386/n/nae715d89f454"
+    },
+    {
+     "label": "連盟理事の取材要約｜12/11",
+     "url": "https://picklespot.day/articles/234/"
+    },
+    {
+     "label": "15〜29歳の予測｜12/4",
+     "url": "https://prtimes.jp/main/html/rd/p/000000714.000018991.html"
+    },
+    {
+     "label": "年代別の予定",
+     "url": "https://prtimes.jp/main/html/rd/p/000000167.000017462.html"
+    }
+   ],
+   "url": "https://note.com/36pb/n/n0eef21c18b93",
+   "state": "既報検証・次の芽",
+   "e": "会員増は追認。予定密度は60代が最大。20代女性への波及は保留。",
+   "alternative": "大会資格のための登録",
+   "forecast": "初心者が2回目に誘い、実際に再参加する例。",
+   "checkpoints": [
+    "2026-12-13",
+    "2026-12-20",
+    "2027-01-03"
+   ],
+   "due": "2026-12-20",
+   "result": "会員増は追認。予定密度は60代が最大。20代女性への波及は保留。",
+   "country": "日本",
+   "first_seen_basis": "旧記録の確認可能日。旧記録が併記のときは分割前の日付",
+   "next_evidence": "初心者が2回目に誘い、実際に再参加する例。"
+  },
+  {
+   "id": "roll",
+   "n": "ローソン｜プレミアムロールケーキ とろける2層のミルクティー ／ Uchi Café×ゴディバ ショコラロールケーキ",
+   "aliases": [
+    "紅茶の余韻か、ガナッシュの濃さか"
+   ],
+   "origin": "new",
+   "route": "商品別のランキング・購入記録→仕様",
+   "first_seen": "2026-12-16",
+   "first_published": "2026-12-16",
+   "checked": "2026-12-16",
+   "observed": "12/1発売・12/11記事",
+   "population": "属性不明",
+   "evidence": [
+    {
+     "label": "今週の口コミと写真",
+     "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31792/"
+    },
+    {
+     "label": "紅茶の価格",
+     "url": "https://www.lawson.co.jp/recommend/original/detail/1535007_1996.html"
+    },
+    {
+     "label": "ショコラの断面",
+     "url": "https://www.lawson.co.jp/company/news/detail/1535065_2504.html"
+    }
+   ],
+   "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31792/",
+   "state": "買い物・口コミ",
+   "e": "12/11のもぐナビ。紅茶は5位で11件、ショコラは1位で5件。",
+   "alternative": "掲載時の平均は紅茶6.0、チョコ6.2（7点満点）。件数は累計。クーポンに触れた人もいて、順位から販売数や味の優劣は読めない。",
+   "forecast": "同じ2品の個別レビュー数と対象週を再確認",
+   "checkpoints": [
+    "2026-12-23",
+    "2026-12-30",
+    "2027-01-13"
+   ],
+   "due": "2026-12-23",
+   "result": "初回観測。先行期間未測定",
+   "country": "日本",
+   "first_seen_basis": "今回の探索日",
+   "next_evidence": "同じ2品の個別レビュー数と対象週を再確認"
+  },
+  {
+   "id": "cheek",
+   "n": "minum｜ミニュム ラブデュアルチーク",
+   "aliases": [
+    "白を何割混ぜるか、自分で決める"
+   ],
+   "origin": "new",
+   "route": "商品別のランキング・購入記録→仕様",
+   "first_seen": "2026-12-16",
+   "first_published": "2026-12-16",
+   "checked": "2026-12-16",
+   "observed": "10/20〜11/19、12/8公表",
+   "population": "属性不明",
+   "evidence": [
+    {
+     "label": "3色の写真｜公式",
+     "url": "https://minum-cosme.com/products/love-dual-cheek"
+    },
+    {
+     "label": "発売時期・色名",
+     "url": "https://maquia.hpplus.jp/cosme/178937/"
+    },
+    {
+     "label": "LIPSの選出理由",
+     "url": "https://prtimes.jp/main/html/rd/p/000000336.000018721.html"
+    }
+   ],
+   "url": "https://minum-cosme.com/products/love-dual-cheek",
+   "state": "買い物・口コミ",
+   "e": "12/8発表のLIPSコスメ部門3位。淡く調整できる2色に反応。",
+   "alternative": "12月賞は10/20〜11/19にクチコミのあった全13,312品が対象。集計対象の投稿には提供等の影響もありうる。12月の販売個数は不明。",
+   "forecast": "体験会と独立した購入者の混色例が続くか",
+   "checkpoints": [
+    "2026-12-23",
+    "2026-12-30",
+    "2027-01-13"
+   ],
+   "due": "2026-12-23",
+   "result": "初回観測。先行期間未測定",
+   "country": "日本",
+   "first_seen_basis": "今回の探索日",
+   "next_evidence": "体験会と独立した購入者の混色例が続くか"
+  },
+  {
+   "id": "wax",
+   "n": "あとりえほのか｜2027年新春 シーリングワックス・スタンプ福袋",
+   "aliases": [
+    "封をするたびに、違う紋章を押す"
+   ],
+   "origin": "new",
+   "route": "商品別のランキング・購入記録→仕様",
+   "first_seen": "2026-12-16",
+   "first_published": "2026-12-16",
+   "checked": "2026-12-16",
+   "observed": "11/30〜12/6、12/9更新",
+   "population": "属性不明",
+   "evidence": [
+    {
+     "label": "箱の中身・納期",
+     "url": "https://store.shopping.yahoo.co.jp/atelierhonoka/fuk-0077.html"
+    },
+    {
+     "label": "楽天の週間表",
+     "url": "https://ranking.rakuten.co.jp/weekly/111142/"
+    }
+   ],
+   "url": "https://store.shopping.yahoo.co.jp/atelierhonoka/fuk-0077.html",
+   "state": "買い物・予約順位",
+   "e": "12/9更新、楽天の手帳・ノート・紙製品で予約品が週間7位。",
+   "alternative": "11/30〜12/6の楽天内順位。予約台数は非公表。両店で同名・同価格を確認。内容と発送条件はYahoo!店の表示で、楽天の決済条件は別。",
+   "forecast": "次回同店同商品が週間上位継続か。年明けに開封記があるか",
+   "checkpoints": [
+    "2026-12-23",
+    "2026-12-30",
+    "2027-01-13"
+   ],
+   "due": "2026-12-23",
+   "result": "初回観測。先行期間未測定",
+   "country": "日本",
+   "first_seen_basis": "今回の探索日",
+   "next_evidence": "次回同店同商品が週間上位継続か。年明けに開封記があるか"
+  },
+  {
+   "id": "comb",
+   "n": "無印良品｜頭皮のマッサージもできるブナ材ヘアコーム",
+   "aliases": [
+    "ポーチの中の、たった8cmの木のくし"
+   ],
+   "origin": "new",
+   "route": "商品別のランキング・購入記録→仕様",
+   "first_seen": "2026-12-16",
+   "first_published": "2026-12-16",
+   "checked": "2026-12-16",
+   "observed": "10/20〜11/19、12/8公表",
+   "population": "属性不明",
+   "evidence": [
+    {
+     "label": "実寸・価格｜ローソン",
+     "url": "https://mldata.lawson.co.jp/recommend/original/detail/1510040_1996.html"
+    },
+    {
+     "label": "使った人の写真",
+     "url": "https://ameblo.jp/blancbonbon/entry-12964250195.html"
+    },
+    {
+     "label": "LIPSヘアケア",
+     "url": "https://prtimes.jp/main/html/rd/p/000000336.000018721.html"
+    }
+   ],
+   "url": "https://mldata.lawson.co.jp/recommend/original/detail/1510040_1996.html",
+   "state": "買い物・口コミ",
+   "e": "12/8発表のLIPSヘアケア部門1位。ローソン限定品が浮上。",
+   "alternative": "前年からの累計人気とは分け、今回は10/20〜11/19対象の月間選出を確認。チークと同じ集計元。売り切れの声から個数は推定しない。",
+   "forecast": "提供のない持ち歩き・使用記録が複数出るか",
+   "checkpoints": [
+    "2026-12-23",
+    "2026-12-30",
+    "2027-01-13"
+   ],
+   "due": "2026-12-23",
+   "result": "初回観測。先行期間未測定",
+   "country": "日本",
+   "first_seen_basis": "今回の探索日",
+   "next_evidence": "提供のない持ち歩き・使用記録が複数出るか"
+  },
+  {
+   "id": "mule",
+   "n": "adidas｜グランドコート ミュール",
+   "aliases": [
+    "スウェットの裾から、毛足をのぞかせる"
+   ],
+   "origin": "new",
+   "route": "商品別のランキング・購入記録→仕様",
+   "first_seen": "2026-12-16",
+   "first_published": "2026-12-16",
+   "checked": "2026-12-16",
+   "observed": "12/13記事・12/14の日別・12/15更新",
+   "population": "属性不明",
+   "evidence": [
+    {
+     "label": "グレーの写真",
+     "url": "https://zozo.jp/shop/abc-mart/goods/111010775/"
+    },
+    {
+     "label": "楽天のミュール日別表",
+     "url": "https://ranking.rakuten.co.jp/daily/304095/"
+    },
+    {
+     "label": "着こなしの取材",
+     "url": "https://newsdig.tbs.co.jp/articles/-/3146806?page=2"
+    },
+    {
+     "label": "9月発売の取材",
+     "url": "https://newsdig.tbs.co.jp/articles/-/3146806?display=1"
+    }
+   ],
+   "url": "https://zozo.jp/shop/abc-mart/goods/111010775/",
+   "state": "買い物・日別順位",
+   "e": "12/14の楽天ミュール部門7位に同モデル。グレーは別の売場で完売表示。",
+   "alternative": "12/13掲載の取材記事に着用例。12/15更新の日別表はモデル名まで一致し、色別の販売点数は不明。冬の気温、取扱量の影響も受ける。",
+   "forecast": "同一の日別表と色別の購入報告が続くか",
+   "checkpoints": [
+    "2026-12-23",
+    "2026-12-30",
+    "2027-01-13"
+   ],
+   "due": "2026-12-23",
+   "result": "初回観測。先行期間未測定",
+   "country": "日本",
+   "first_seen_basis": "今回の探索日",
+   "next_evidence": "同一の日別表と色別の購入報告が続くか"
+  },
+  {
+   "id": "camera",
+   "n": "KODAK｜PIXPRO C1 ブラウン",
+   "aliases": [
+    "自撮りのときだけ、画面をくるり"
+   ],
+   "origin": "new",
+   "route": "商品別のランキング・購入記録→仕様",
+   "first_seen": "2026-12-16",
+   "first_published": "2026-12-16",
+   "checked": "2026-12-16",
+   "observed": "11月、11/16〜30、11/30〜12/6、12/16確認",
+   "population": "属性不明",
+   "evidence": [
+    {
+     "label": "画面の仕様・価格",
+     "url": "https://kakaku.com/item/K0001696087/spec/"
+    },
+    {
+     "label": "BCNの週間実売",
+     "url": "https://www.bcnretail.com/ranking/weekly/contents_type=163"
+    },
+    {
+     "label": "11月月間の参照先",
+     "url": "https://www.bcnretail.com/ranking/monthly/contents_type=192"
+    },
+    {
+     "label": "ヨドバシの11月下期",
+     "url": "https://getnavi.jp/capa/news/512019/"
+    }
+   ],
+   "url": "https://kakaku.com/item/K0001696087/spec/",
+   "state": "買い物・実売順位",
+   "e": "BCNの直近確認週で茶が3位、黒が2位。11月の月間でも茶は2位。",
+   "alternative": "BCNの11/30〜12/6の実売順位と11月月間。週・月で窓が違うため、茶が後退したとも黒が急増したとも言えない。台数・購入者年代は不明。 別集計のヨドバシ11月下期でも、色をまとめたC1が8位。",
+   "forecast": "次のBCN週報でもC1が上位10機に残るか",
+   "checkpoints": [
+    "2026-12-23",
+    "2026-12-30",
+    "2027-01-13"
+   ],
+   "due": "2026-12-23",
+   "result": "初回観測。先行期間未測定",
+   "country": "日本",
+   "first_seen_basis": "今回の探索日",
+   "next_evidence": "次のBCN週報でもC1が上位10機に残るか"
+  },
+  {
+   "id": "phone-craft",
+   "n": "通話をつないで手作り",
+   "aliases": [],
+   "origin": "new",
+   "route": "行動からの探索",
+   "first_seen": "2026-12-16",
+   "first_published": null,
+   "checked": "2026-12-16",
+   "observed": "12/7",
+   "population": "属性不明",
+   "evidence": [
+    {
+     "label": "通話をつないで手作り",
+     "url": "https://note.com/aipikumin/n/nb106ed5b91ea"
+    }
+   ],
+   "url": "https://note.com/aipikumin/n/nb106ed5b91ea",
+   "state": "取材メモ",
+   "e": "誕生祝いのシールを作った一例",
+   "alternative": "一度の誕生日",
+   "forecast": "別の人の通話制作記録を探す",
+   "checkpoints": [
+    "2026-12-23",
+    "2026-12-30",
+    "2027-01-13"
+   ],
+   "due": "2026-12-23",
+   "result": "初回観測。先行期間未測定",
+   "country": "日本",
+   "first_seen_basis": "今回の探索日",
+   "next_evidence": "別の人の通話制作記録を探す"
+  },
+  {
+   "id": "pink",
+   "n": "ピンクのクリスマス",
+   "aliases": [],
+   "origin": "new",
+   "route": "行動からの探索",
+   "first_seen": "2026-12-16",
+   "first_published": null,
+   "checked": "2026-12-16",
+   "observed": "12/14",
+   "population": "属性不明",
+   "evidence": [
+    {
+     "label": "ピンクのクリスマス",
+     "url": "https://www.khan.co.kr/article/202612141018011"
+    }
+   ],
+   "url": "https://www.khan.co.kr/article/202612141018011",
+   "state": "取材メモ",
+   "e": "韓国語報道。米国の装飾を含む",
+   "alternative": "海外の季節報道",
+   "forecast": "日本の独立した自宅例が出るか",
+   "checkpoints": [
+    "2026-12-23",
+    "2026-12-30",
+    "2027-01-13"
+   ],
+   "due": "2026-12-23",
+   "result": "初回観測。先行期間未測定",
+   "country": "海外",
+   "first_seen_basis": "今回の探索日",
+   "next_evidence": "日本の独立した自宅例が出るか"
+  },
+  {
+   "id": "red",
+   "n": "クリスマス写真のポーズ",
+   "aliases": [],
+   "origin": "new",
+   "route": "行動からの探索",
+   "first_seen": "2026-12-16",
+   "first_published": null,
+   "checked": "2026-12-16",
+   "observed": "12/9観測の紹介記事・検索のみ",
+   "population": "属性不明",
+   "evidence": [
+    {
+     "label": "クリスマス写真のポーズ",
+     "url": "https://post.smzdm.com/p/a3mr02g5/"
+    }
+   ],
+   "url": "https://post.smzdm.com/p/a3mr02g5/",
+   "state": "取材メモ",
+   "e": "中国語記事の候補",
+   "alternative": "原投稿と属性不明",
+   "forecast": "国内で同じ構図の実践が出るか",
+   "checkpoints": [
+    "2026-12-23",
+    "2026-12-30",
+    "2027-01-13"
+   ],
+   "due": "2026-12-23",
+   "result": "初回観測。先行期間未測定",
+   "country": "海外",
+   "first_seen_basis": "今回の探索日",
+   "next_evidence": "国内で同じ構図の実践が出るか"
+  },
+  {
+   "id": "nui-fork",
+   "n": "ぬい撮りさすまた",
+   "aliases": [],
+   "origin": "new",
+   "route": "供給起点",
+   "first_seen": "2026-12-16",
+   "first_published": null,
+   "checked": "2026-12-16",
+   "observed": "12/11発売告知",
+   "population": "属性不明",
+   "evidence": [
+    {
+     "label": "ぬい撮りさすまた",
+     "url": "https://www.rakuten.co.jp/ravillage/contents/news/n-00400/"
+    }
+   ],
+   "url": "https://www.rakuten.co.jp/ravillage/contents/news/n-00400/",
+   "state": "取材メモ",
+   "e": "販売者情報のみ",
+   "alternative": "発売だけでは需要不明",
+   "forecast": "購入後の屋外撮影を確認",
+   "checkpoints": [
+    "2026-12-23",
+    "2026-12-30",
+    "2027-01-13"
+   ],
+   "due": "2026-12-23",
+   "result": "初回観測。先行期間未測定",
+   "country": "日本",
+   "first_seen_basis": "今回の探索日",
+   "next_evidence": "購入後の屋外撮影を確認"
+  },
+  {
+   "id": "snap-note",
+   "n": "キーホルダー式ノート",
+   "aliases": [],
+   "origin": "new",
+   "route": "小売取材",
+   "first_seen": "2026-12-16",
+   "first_published": null,
+   "checked": "2026-12-16",
+   "observed": "12/15",
+   "population": "属性不明",
+   "evidence": [
+    {
+     "label": "キーホルダー式ノート",
+     "url": "https://www.fnn.jp/articles/-/1171617"
+    }
+   ],
+   "url": "https://www.fnn.jp/articles/-/1171617",
+   "state": "取材メモ",
+   "e": "鹿児島ロフトの売場ヒアリング",
+   "alternative": "個別SKUの同定が困難",
+   "forecast": "具体品の使用・購入を確認",
+   "checkpoints": [
+    "2026-12-23",
+    "2026-12-30",
+    "2027-01-13"
+   ],
+   "due": "2026-12-23",
+   "result": "初回観測。先行期間未測定",
+   "country": "日本",
+   "first_seen_basis": "今回の探索日",
+   "next_evidence": "具体品の使用・購入を確認"
+  },
+  {
+   "id": "hyrox",
+   "n": "HYROX",
+   "aliases": [],
+   "origin": "new",
+   "route": "予定から逆引き",
+   "first_seen": "2026-12-16",
+   "first_published": null,
+   "checked": "2026-12-16",
+   "observed": "12/6",
+   "population": "属性不明",
+   "evidence": [
+    {
+     "label": "HYROX",
+     "url": "https://note.com/kenji_fujimitsu/n/n7448d15d5443"
+    }
+   ],
+   "url": "https://note.com/kenji_fujimitsu/n/n7448d15d5443",
+   "state": "取材メモ",
+   "e": "初参加の体験記。予定は20〜30代に多い",
+   "alternative": "競技経験者の事例",
+   "forecast": "初参加同士のグループが継続するか",
+   "checkpoints": [
+    "2026-12-23",
+    "2026-12-30",
+    "2027-01-13"
+   ],
+   "due": "2026-12-23",
+   "result": "初回観測。先行期間未測定",
+   "country": "日本",
+   "first_seen_basis": "今回の探索日",
+   "next_evidence": "初参加同士のグループが継続するか"
+  },
+  {
+   "id": "biryani",
+   "n": "ビリヤニ",
+   "aliases": [],
+   "origin": "new",
+   "route": "予定から逆引き",
+   "first_seen": "2026-12-16",
+   "first_published": null,
+   "checked": "2026-12-16",
+   "observed": "12/3",
+   "population": "属性不明",
+   "evidence": [
+    {
+     "label": "ビリヤニ",
+     "url": "https://prtimes.jp/main/html/rd/p/000000167.000017462.html"
+    }
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000000167.000017462.html",
+   "state": "取材メモ",
+   "e": "全予定1万件当たりの年比較1.82倍",
+   "alternative": "飲食店の予定と家の食事を識別不能",
+   "forecast": "どこでどう食べるのか別調査で確認",
+   "checkpoints": [
+    "2026-12-23",
+    "2026-12-30",
+    "2027-01-13"
+   ],
+   "due": "2026-12-23",
+   "result": "初回観測。先行期間未測定",
+   "country": "日本",
+   "first_seen_basis": "今回の探索日",
+   "next_evidence": "どこでどう食べるのか別調査で確認"
+  },
+  {
+   "id": "pharma-movie",
+   "n": "劇場版 薬屋のひとりごと 亡妃の秘宝",
+   "aliases": [],
+   "origin": "new",
+   "route": "興行",
+   "first_seen": "2026-12-16",
+   "first_published": null,
+   "checked": "2026-12-16",
+   "observed": "12/11〜13、12/15記事",
+   "population": "属性不明",
+   "evidence": [
+    {
+     "label": "劇場版 薬屋のひとりごと 亡妃の秘宝",
+     "url": "https://eiga.com/news/20261215/4/?lid=movie_news_4"
+    }
+   ],
+   "url": "https://eiga.com/news/20261215/4/?lid=movie_news_4",
+   "state": "取材メモ",
+   "e": "初週74.3万人。",
+   "alternative": "映画初動",
+   "forecast": "独立した遊びへの派生",
+   "checkpoints": [
+    "2026-12-23",
+    "2026-12-30",
+    "2027-01-13"
+   ],
+   "due": "2026-12-23",
+   "result": "初回観測。先行期間未測定",
+   "country": "日本",
+   "first_seen_basis": "今回の探索日",
+   "next_evidence": "独立した遊びへの派生"
+  },
+  {
+   "id": "vivant-film",
+   "n": "劇場版 VIVANT",
+   "aliases": [],
+   "origin": "tracking",
+   "route": "前号照合",
+   "first_seen": "2026-12-13",
+   "first_published": "2026-12-13",
+   "checked": "2026-12-16",
+   "observed": "12/11〜13・12/15公表",
+   "population": "属性不明",
+   "evidence": [
+    {
+     "label": "劇場版 VIVANT",
+     "url": "https://eiga.com/news/20261215/4/?lid=movie_news_4"
+    }
+   ],
+   "url": "https://eiga.com/news/20261215/4/?lid=movie_news_4",
+   "state": "前号照合",
+   "e": "358.8万→149.5万人。2週目減速",
+   "alternative": "発売・季節・ランキング圏外と需要減は区別",
+   "forecast": "次の同条件の利用・販売数量と年齢別の声を再確認",
+   "checkpoints": [
+    "2026-12-20",
+    "2026-12-27",
+    "2027-01-10"
+   ],
+   "due": "2026-12-20",
+   "result": "358.8万→149.5万人。2週目減速",
+   "country": "日本",
+   "first_seen_basis": "旧記録の確認可能日。旧記録が併記のときは分割前の日付",
+   "next_evidence": "次の同条件の利用・販売数量と年齢別の声を再確認"
+  },
+  {
+   "id": "sports",
+   "n": "Nintendo Switch Sports Resort",
+   "aliases": [],
+   "origin": "tracking",
+   "route": "前号照合",
+   "first_seen": "2026-11-29",
+   "first_published": "2026-11-29",
+   "checked": "2026-12-16",
+   "observed": "11/30〜12/6・12/10公表",
+   "population": "属性不明",
+   "evidence": [
+    {
+     "label": "Nintendo Switch Sports Resort",
+     "url": "https://www.famitsu.com/article/202612/96837?page=1"
+    }
+   ],
+   "url": "https://www.famitsu.com/article/202612/96837?page=1",
+   "state": "前号照合",
+   "e": "前号後の同条件値は未取得",
+   "alternative": "発売・季節・ランキング圏外と需要減は区別",
+   "forecast": "次の同条件の利用・販売数量と年齢別の声を再確認",
+   "checkpoints": [
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-27"
+   ],
+   "due": "2026-12-27",
+   "result": "前号後の同条件値は未取得",
+   "country": "日本",
+   "first_seen_basis": "旧記録の確認可能日。旧記録が併記のときは分割前の日付",
+   "next_evidence": "次の同条件の利用・販売数量と年齢別の声を再確認"
+  },
+  {
+   "id": "shops-total",
+   "n": "日本TikTok Shopの購買拡大",
+   "aliases": [],
+   "origin": "tracking",
+   "route": "前号照合",
+   "first_seen": "2026-12-06",
+   "first_published": "2026-12-06",
+   "checked": "2026-12-16",
+   "observed": "12/7〜13・12/14公表",
+   "population": "属性不明",
+   "evidence": [
+    {
+     "label": "日本TikTok Shopの購買拡大",
+     "url": "https://note.com/salon_fukuten/n/n5a85d756c838"
+    }
+   ],
+   "url": "https://note.com/salon_fukuten/n/n5a85d756c838",
+   "state": "前号照合",
+   "e": "全体の同一窓GMVは今回未観測",
+   "alternative": "発売・季節・ランキング圏外と需要減は区別",
+   "forecast": "次の同条件の利用・販売数量と年齢別の声を再確認",
+   "checkpoints": [
+    "2026-12-13",
+    "2026-12-20",
+    "2027-01-03"
+   ],
+   "due": "2026-12-20",
+   "result": "全体の同一窓GMVは今回未観測",
+   "country": "日本",
+   "first_seen_basis": "旧記録の確認可能日。旧記録が併記のときは分割前の日付",
+   "next_evidence": "次の同条件の利用・販売数量と年齢別の声を再確認"
+  },
+  {
+   "id": "dadawoca",
+   "n": "dadawoca",
+   "aliases": [],
+   "origin": "tracking",
+   "route": "前号照合",
+   "first_seen": "2026-12-13",
+   "first_published": "2026-12-13",
+   "checked": "2026-12-16",
+   "observed": "12/7〜13・12/14公表",
+   "population": "属性不明",
+   "evidence": [
+    {
+     "label": "dadawoca",
+     "url": "https://note.com/salon_fukuten/n/n5a85d756c838"
+    }
+   ],
+   "url": "https://note.com/salon_fukuten/n/n5a85d756c838",
+   "state": "前号照合",
+   "e": "推計4,941個、前年比ではなく前週比−66%",
+   "alternative": "発売・季節・ランキング圏外と需要減は区別",
+   "forecast": "次の同条件の利用・販売数量と年齢別の声を再確認",
+   "checkpoints": [
+    "2026-12-20",
+    "2026-12-27",
+    "2027-01-10"
+   ],
+   "due": "2026-12-20",
+   "result": "推計4,941個、前年比ではなく前週比−66%",
+   "country": "日本",
+   "first_seen_basis": "旧記録の確認可能日。旧記録が併記のときは分割前の日付",
+   "next_evidence": "次の同条件の利用・販売数量と年齢別の声を再確認"
+  },
+  {
+   "id": "taonini",
+   "n": "taonini",
+   "aliases": [],
+   "origin": "tracking",
+   "route": "前号照合",
+   "first_seen": "2026-12-13",
+   "first_published": "2026-12-13",
+   "checked": "2026-12-16",
+   "observed": "12/7〜13・12/14公表",
+   "population": "属性不明",
+   "evidence": [
+    {
+     "label": "taonini",
+     "url": "https://note.com/salon_fukuten/n/n5a85d756c838"
+    }
+   ],
+   "url": "https://note.com/salon_fukuten/n/n5a85d756c838",
+   "state": "前号照合",
+   "e": "推計約12,000個、前週比＋12%",
+   "alternative": "発売・季節・ランキング圏外と需要減は区別",
+   "forecast": "次の同条件の利用・販売数量と年齢別の声を再確認",
+   "checkpoints": [
+    "2026-12-20",
+    "2026-12-27",
+    "2027-01-10"
+   ],
+   "due": "2026-12-20",
+   "result": "推計約12,000個、前週比＋12%",
+   "country": "日本",
+   "first_seen_basis": "旧記録の確認可能日。旧記録が併記のときは分割前の日付",
+   "next_evidence": "次の同条件の利用・販売数量と年齢別の声を再確認"
+  },
+  {
+   "id": "rosaliia",
+   "n": "Rosaliia",
+   "aliases": [],
+   "origin": "tracking",
+   "route": "前号照合",
+   "first_seen": "2026-12-13",
+   "first_published": "2026-12-13",
+   "checked": "2026-12-16",
+   "observed": "12/7〜13・12/14公表",
+   "population": "属性不明",
+   "evidence": [
+    {
+     "label": "Rosaliia",
+     "url": "https://note.com/salon_fukuten/n/n5a85d756c838"
+    }
+   ],
+   "url": "https://note.com/salon_fukuten/n/n5a85d756c838",
+   "state": "前号照合",
+   "e": "上位20店外。数量不明",
+   "alternative": "発売・季節・ランキング圏外と需要減は区別",
+   "forecast": "次の同条件の利用・販売数量と年齢別の声を再確認",
+   "checkpoints": [
+    "2026-12-20",
+    "2026-12-27",
+    "2027-01-10"
+   ],
+   "due": "2026-12-20",
+   "result": "上位20店外。数量不明",
+   "country": "日本",
+   "first_seen_basis": "旧記録の確認可能日。旧記録が併記のときは分割前の日付",
+   "next_evidence": "次の同条件の利用・販売数量と年齢別の声を再確認"
+  },
+  {
+   "id": "coji",
+   "n": "コジコジ ふわふわめじるしアクセサリー",
+   "aliases": [],
+   "origin": "tracking",
+   "route": "前号照合",
+   "first_seen": "2026-12-13",
+   "first_published": null,
+   "checked": "2026-12-16",
+   "observed": "12月第2週、12/15公式更新",
+   "population": "属性不明",
+   "evidence": [
+    {
+     "label": "コジコジ ふわふわめじるしアクセサリー",
+     "url": "https://www.gashapon.jp/products/detail.php?jan_code=4570118181626000"
+    }
+   ],
+   "url": "https://www.gashapon.jp/products/detail.php?jan_code=4570118181626000",
+   "state": "前号照合",
+   "e": "全国の供給情報のみ。両国・錦糸町は不明",
+   "alternative": "発売・季節・ランキング圏外と需要減は区別",
+   "forecast": "次の同条件の利用・販売数量と年齢別の声を再確認",
+   "checkpoints": [
+    "2026-12-20",
+    "2026-12-27",
+    "2027-01-10"
+   ],
+   "due": "2026-12-20",
+   "result": "全国の供給情報のみ。両国・錦糸町は不明",
+   "country": "日本",
+   "first_seen_basis": "旧記録の確認可能日。旧記録が併記のときは分割前の日付",
+   "next_evidence": "次の同条件の利用・販売数量と年齢別の声を再確認"
+  },
+  {
+   "id": "minecraft-gift",
+   "n": "ファミマのマインクラフト購入特典",
+   "aliases": [],
+   "origin": "tracking",
+   "route": "前号照合",
+   "first_seen": "2026-12-13",
+   "first_published": "2026-12-13",
+   "checked": "2026-12-16",
+   "observed": "12/15開始報道",
+   "population": "属性不明",
+   "evidence": [
+    {
+     "label": "ファミマのマインクラフト購入特典",
+     "url": "https://game.watch.impress.co.jp/docs/news/2163597.html"
+    }
+   ],
+   "url": "https://game.watch.impress.co.jp/docs/news/2163597.html",
+   "state": "前号照合",
+   "e": "開始のみ。数量なし",
+   "alternative": "発売・季節・ランキング圏外と需要減は区別",
+   "forecast": "次の同条件の利用・販売数量と年齢別の声を再確認",
+   "checkpoints": [
+    "2026-12-20",
+    "2026-12-27",
+    "2027-01-10"
+   ],
+   "due": "2026-12-20",
+   "result": "開始のみ。数量なし",
+   "country": "日本",
+   "first_seen_basis": "旧記録の確認可能日。旧記録が併記のときは分割前の日付",
+   "next_evidence": "次の同条件の利用・販売数量と年齢別の声を再確認"
+  },
+  {
+   "id": "revisit-1",
+   "n": "カップデコ",
+   "aliases": [],
+   "origin": "tracking",
+   "route": "既存の仮説を再検索",
+   "first_seen": "2026-12-15",
+   "first_published": null,
+   "checked": "2026-12-16",
+   "observed": "12/12→12/15分を再検索",
+   "population": "属性不明",
+   "evidence": [
+    {
+     "label": "比較用の既存資料",
+     "url": "https://newsdig.tbs.co.jp/articles/-/3152654?display=1"
+    }
+   ],
+   "url": "https://newsdig.tbs.co.jp/articles/-/3152654?display=1",
+   "state": "継続調査",
+   "e": "掲載に足る追加の実践を確認できず",
+   "alternative": "既存作例の再流通",
+   "forecast": "別の参加者、新しい使い方、同条件の購買を確認。",
+   "checkpoints": [
+    "2026-12-22",
+    "2026-12-29",
+    "2027-01-12"
+   ],
+   "due": "2026-12-22",
+   "result": "掲載に足る追加の実践を確認できず",
+   "country": "日本",
+   "first_seen_basis": "旧記録の確認可能日。旧記録が併記のときは分割前の日付",
+   "next_evidence": "別の参加者、新しい使い方、同条件の購買を確認。"
+  },
+  {
+   "id": "revisit-2",
+   "n": "紙コラージュ",
+   "aliases": [],
+   "origin": "tracking",
+   "route": "既存の仮説を再検索",
+   "first_seen": "2026-12-15",
+   "first_published": null,
+   "checked": "2026-12-16",
+   "observed": "12/13→12/15分を再検索",
+   "population": "属性不明",
+   "evidence": [
+    {
+     "label": "比較用の既存資料",
+     "url": "https://www.fnn.jp/articles/-/1169617"
+    }
+   ],
+   "url": "https://www.fnn.jp/articles/-/1169617",
+   "state": "継続調査",
+   "e": "掲載に足る追加の実践を確認できず",
+   "alternative": "既存作例の再流通",
+   "forecast": "別の参加者、新しい使い方、同条件の購買を確認。",
+   "checkpoints": [
+    "2026-12-22",
+    "2026-12-29",
+    "2027-01-12"
+   ],
+   "due": "2026-12-22",
+   "result": "掲載に足る追加の実践を確認できず",
+   "country": "日本",
+   "first_seen_basis": "旧記録の確認可能日。旧記録が併記のときは分割前の日付",
+   "next_evidence": "別の参加者、新しい使い方、同条件の購買を確認。"
+  },
+  {
+   "id": "revisit-3",
+   "n": "ミニミー加工",
+   "aliases": [],
+   "origin": "tracking",
+   "route": "既存の仮説を再検索",
+   "first_seen": "2026-12-15",
+   "first_published": null,
+   "checked": "2026-12-16",
+   "observed": "12/4→12/15分を再検索",
+   "population": "属性不明",
+   "evidence": [
+    {
+     "label": "比較用の既存資料",
+     "url": "https://newsdig.tbs.co.jp/articles/-/3133050?display=1"
+    }
+   ],
+   "url": "https://newsdig.tbs.co.jp/articles/-/3133050?display=1",
+   "state": "継続調査",
+   "e": "掲載に足る追加の実践を確認できず",
+   "alternative": "既存作例の再流通",
+   "forecast": "別の参加者、新しい使い方、同条件の購買を確認。",
+   "checkpoints": [
+    "2026-12-22",
+    "2026-12-29",
+    "2027-01-12"
+   ],
+   "due": "2026-12-22",
+   "result": "掲載に足る追加の実践を確認できず",
+   "country": "日本",
+   "first_seen_basis": "旧記録の確認可能日。旧記録が併記のときは分割前の日付",
+   "next_evidence": "別の参加者、新しい使い方、同条件の購買を確認。"
+  },
+  {
+   "id": "revisit-4",
+   "n": "立体ペン",
+   "aliases": [],
+   "origin": "tracking",
+   "route": "既存の仮説を再検索",
+   "first_seen": "2026-12-15",
+   "first_published": null,
+   "checked": "2026-12-16",
+   "observed": "12/11→12/15分を再検索",
+   "population": "属性不明",
+   "evidence": [
+    {
+     "label": "比較用の既存資料",
+     "url": "https://note.com/salon_fukuten/n/n2c2b701769f2"
+    }
+   ],
+   "url": "https://note.com/salon_fukuten/n/n2c2b701769f2",
+   "state": "継続調査",
+   "e": "掲載に足る追加の実践を確認できず",
+   "alternative": "子どもへの贈答、親子の工作需要でも説明可能。対象商品購入者の年齢は不明。",
+   "forecast": "別の参加者、新しい使い方、同条件の購買を確認。",
+   "checkpoints": [
+    "2026-12-22",
+    "2026-12-29",
+    "2027-01-12"
+   ],
+   "due": "2026-12-22",
+   "result": "掲載に足る追加の実践を確認できず",
+   "country": "日本",
+   "first_seen_basis": "旧記録の確認可能日。旧記録が併記のときは分割前の日付",
+   "next_evidence": "別の参加者、新しい使い方、同条件の購買を確認。"
+  },
+  {
+   "id": "revisit-5",
+   "n": "スクイーズ自作",
+   "aliases": [],
+   "origin": "tracking",
+   "route": "既存の仮説を再検索",
+   "first_seen": "2026-12-15",
+   "first_published": null,
+   "checked": "2026-12-16",
+   "observed": "12/11→12/15分を再検索",
+   "population": "属性不明",
+   "evidence": [
+    {
+     "label": "比較用の既存資料",
+     "url": "https://note.com/salon_fukuten/n/n2c2b701769f2"
+    },
+    {
+     "label": "別商品の親子・クリスマス向けの例",
+     "url": "https://item.rakuten.co.jp/auc-my-mama/2927-90/"
+    }
+   ],
+   "url": "https://note.com/salon_fukuten/n/n2c2b701769f2",
+   "state": "継続調査",
+   "e": "掲載に足る追加の実践を確認できず",
+   "alternative": "子どもへの贈答、親子の工作需要でも説明可能。対象商品購入者の年齢は不明。",
+   "forecast": "別の参加者、新しい使い方、同条件の購買を確認。",
+   "checkpoints": [
+    "2026-12-22",
+    "2026-12-29",
+    "2027-01-12"
+   ],
+   "due": "2026-12-22",
+   "result": "掲載に足る追加の実践を確認できず",
+   "country": "日本",
+   "first_seen_basis": "旧記録の確認可能日。旧記録が併記のときは分割前の日付",
+   "next_evidence": "別の参加者、新しい使い方、同条件の購買を確認。"
+  },
+  {
+   "id": "revisit-6",
+   "n": "有線イヤホン装飾",
+   "aliases": [],
+   "origin": "tracking",
+   "route": "既存の仮説を再検索",
+   "first_seen": "2026-12-15",
+   "first_published": null,
+   "checked": "2026-12-16",
+   "observed": "11/24→12/15分を再検索",
+   "population": "属性不明",
+   "evidence": [
+    {
+     "label": "比較用の既存資料",
+     "url": "https://prtimes.jp/main/html/rd/p/000000186.000044523.html"
+    }
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000000186.000044523.html",
+   "state": "継続調査",
+   "e": "掲載に足る追加の実践を確認できず",
+   "alternative": "既存作例の再流通",
+   "forecast": "別の参加者、新しい使い方、同条件の購買を確認。",
+   "checkpoints": [
+    "2026-12-22",
+    "2026-12-29",
+    "2027-01-12"
+   ],
+   "due": "2026-12-22",
+   "result": "掲載に足る追加の実践を確認できず",
+   "country": "日本",
+   "first_seen_basis": "旧記録の確認可能日。旧記録が併記のときは分割前の日付",
+   "next_evidence": "別の参加者、新しい使い方、同条件の購買を確認。"
+  }
+ ],
+ "coverage": [
+  [
+   "アプリ",
+   "https://apps.apple.com/jp/iphone/charts/6008?chart=top-free",
+   "日本の写真・ビデオ無料表→Fotee Cam、レビューを別確認"
+  ],
+  [
+   "配信",
+   "https://play.rakuten.co.jp/static/ranking",
+   "12/7〜13のパネル。旧作376→446人。第3期アニメ814人"
+  ],
+  [
+   "映画・アニメ",
+   "https://eiga.com/news/20261215/4/?lid=movie_news_4",
+   "首位は同窓減、新作2位は初動"
+  ],
+  [
+   "ゲーム",
+   "https://www.famitsu.com/article/202612/96837?page=1",
+   "新たな比較週は取得なし"
+  ],
+  [
+   "書籍・絵本・漫画",
+   "https://www.tohan.jp/wp/wp-content/uploads/2026/12/20261208.pdf#page=4",
+   "12/8トーハンまで。同じ集計を再度新着にしない"
+  ],
+  [
+   "キャラクター・カプセル",
+   "https://www.gashapon.jp/products/detail.php?jan_code=4570118181626000",
+   "コジコジの12月第2週は供給のみ。ほっぺちゃんの需要確認なし"
+  ],
+  [
+   "食品・コンビニ",
+   "https://mognavi.jp/news/matome/gen-pickupRanking-31792/",
+   "個別商品の口コミを比較。外食の実売は未調査"
+  ],
+  [
+   "服・美容",
+   "https://ranking.rakuten.co.jp/daily/304095/",
+   "日別、LIPS、@cosme、GU。WEARは検索に限定"
+  ],
+  [
+   "技術",
+   "https://www.bcnretail.com/ranking/weekly/contents_type=163",
+   "BCNとヨドバシ、色別の集計差に注意"
+  ],
+  [
+   "場所・体験",
+   "https://prtimes.jp/main/html/rd/p/000000026.000167249.html",
+   "大判写真。予定データ、取材で反証確認"
+  ]
+ ],
+ "routes": {
+  "behavior": [
+   "phone-craft",
+   "book-pocket",
+   "beaded-pen",
+   "plush-caption",
+   "pink",
+   "red",
+   "mega-four"
+  ],
+  "category": [
+   "guess-cam",
+   "mule",
+   "cheek",
+   "comb",
+   "camera",
+   "roll",
+   "wax",
+   "snap-note",
+   "nui-fork",
+   "mega-four",
+   "pharma-movie"
+  ],
+  "followup": [
+   "taco-table",
+   "hyrox",
+   "biryani",
+   "pickle-friends"
+  ]
+ },
+ "overlap": [
+  "mega-four"
+ ],
+ "base": "2026-12-13-evidence.json",
+ "prior_results": [
+  {
+   "n": "劇場版 VIVANT",
+   "prior": "12/4〜6全国動員358.8万人、興収58.11億円で初登場1位。前作週比ではなく新作3日初動を評価。興行通信社提供の集計、転載を複数ソースに数えない。ドラマ旧作のパネル視聴も別観測で反発したが映画購入との因果・若者年代は不明。次：第2週の同じ3日と客層。確認12/13。",
+   "url": "https://eiga.com/ranking/jp",
+   "outcome": "358.8万→149.5万人。2週目減速"
+  },
+  {
+   "n": "日本TikTok Shopの購買拡大",
+   "prior": "12/10公表Astream Deepの11月国内GMV推計281億円、10月153億円から+84%。中古・コレクション除外でも188億円・+38%。前回Kalodata週間推計とは別事業者・別集計窓で追随を確認し合算しない。12月第1週の市場全体値は未取得、週次加速継続とは断定しない。購入年代・返品補正は不明。確認12/13。",
+   "url": "https://prtimes.jp/main/html/rd/p/000000204.000033706.html",
+   "outcome": "全体の同一窓GMVは今回未観測"
+  },
+  {
+   "n": "Nintendo Switch Sports Resort",
+   "prior": "国内パッケージ等推計10486→12764→16385本、同じ7日窓で2週連続増。直近+28.4%でも順位3→6位。若者の利用者成長率ではなく流通推計。DLカード・本体同梱を含む。独立需要指標の追随は未確認で多様性5/15。確認12/13。",
+   "url": "https://www.famitsu.com/article/202612/96837?page=1",
+   "outcome": "前号後の同条件値は未取得"
+  },
+  {
+   "n": "ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ",
+   "prior": "初週3機種計290188本。Switch2 156932、Switch 92907、PS5 40349。発売12/3、1・2・4位。単週の新作初動と既存作の成長を分離。次週維持・DL・若者層待ち。",
+   "url": "https://www.famitsu.com/article/202612/96837?page=1",
+   "outcome": "下記監査表を参照。独立した新判定なし"
+  },
+  {
+   "n": "モンスターハンターワイルズ デラックスエディション（Switch 2）",
+   "prior": "12/4発売、初週78997本で3位。シリーズ全体や他機種と混同しない。仕様・メーカー価格の照合不足でShopping保留。",
+   "url": "https://www.famitsu.com/article/202612/96837?page=1",
+   "outcome": "下記監査表を参照。独立した新判定なし"
+  },
+  {
+   "n": "パンどろぼう",
+   "prior": "12/8トーハン児童書1・2位を含む複数作の需要を確認。前回総合6位との順位比較はカテゴリーが違うため不可。部数増減は不明。過去のアニメ・コンビニ接点は前回記録、今週新接点とファミマSKU実売は未確認。固定掲載でなく今週の書籍需要を根拠に継続。",
+   "url": "https://www.tohan.jp/wp/wp-content/uploads/2026/12/20261208.pdf",
+   "outcome": "下記監査表を参照。独立した新判定なし"
+  },
+  {
+   "n": "VIVANT（2023）",
+   "prior": "配信パネル視聴283→376人（+32.9%）、10→7位。前々週518人には戻らず、映画公開との同時性のみ。全国利用者増や映画からの流入と断定しない。",
+   "url": "https://play.rakuten.co.jp/static/ranking",
+   "outcome": "下記監査表を参照。独立した新判定なし"
+  },
+  {
+   "n": "ゴジラ-0.0",
+   "prior": "週末23.1万→14.9万人、3.82億→2.44億円、動員−35.5%。1→3位。高い累計と週減速を分離。",
+   "url": "https://eiga.com/ranking/jp",
+   "outcome": "下記監査表を参照。独立した新判定なし"
+  },
+  {
+   "n": "GOAT Winter 2027／ノラネコぐんだん クリスマス",
+   "prior": "12/8取次総合首位GOAT、児童書6位ノラネコぐんだんを検知。単週順位のみ、冊数・前年比は不明。季節リスト全体の成長に置換しない。",
+   "url": "https://www.tohan.jp/wp/wp-content/uploads/2026/12/20261208.pdf",
+   "outcome": "下記監査表を参照。独立した新判定なし"
+  },
+  {
+   "n": "dadawoca／Rosaliia／taonini",
+   "prior": "FastMossを独自集計した公開記事で店舗販売数量+72%／+172%／+28%。店舗全体とSKUを分離。美容・カラコン・スクイーズの新顔として追跡、返品・価格・音源等未確認。ShoppingはSKU照合待ち。",
+   "url": "https://note.com/salon_fukuten/n/n4d942d0c56df",
+   "outcome": "下記監査表を参照。独立した新判定なし"
+  },
+  {
+   "n": "Setlog／AI利用／SNS動画からの訪問",
+   "prior": "JTB総研11/19公表、10/16〜17調査。18〜69歳三大都市圏のスクリーニング1万、本調査旅行経験スマホ利用1030人。29歳以下女性Setlog3割超、AI関連利用全体67.5%（前年比+8.8pt）。全国若者代表値でも当週増でもない。",
+   "url": "https://www.tourism.jp/research-reports/technology-2026/",
+   "outcome": "下記監査表を参照。独立した新判定なし"
+  },
+  {
+   "n": "ファミマ地域限定ホイップパン／Minecraft・ペルソナ購入企画",
+   "prior": "パン12/8、ペルソナ購入景品12/8、Minecraft企画12/15予定を公式確認。購入企画は販路・供給で実売増ではない。食品SKU購買・地域在庫は未確認。",
+   "url": "https://www.family.co.jp/campaign.html",
+   "outcome": "下記監査表を参照。独立した新判定なし"
+  },
+  {
+   "n": "コジコジ／ほっぺちゃん等12月カプセル再販",
+   "prior": "カテゴリ検索で第2週新作・再販を検知。メーカー新商品本文取得不可、販売数量なし。全国発売と店舗入荷を分離し、両国・錦糸町の在庫は未確認、表示しない。",
+   "url": "https://gashapon.jp/new/",
+   "outcome": "下記監査表を参照。独立した新判定なし"
+  },
+  {
+   "n": "グランド・セフト・オートVI",
+   "prior": "国内パッケージ等48124→12084本、−74.9%、1→8位。同じ7日で減速。前回WATCH終了、人気消失とは断定しない。",
+   "url": "https://www.famitsu.com/article/202612/96837?page=1",
+   "outcome": "下記監査表を参照。独立した新判定なし"
+  },
+  {
+   "n": "雨穴の家",
+   "prior": "12/8取次総合1→7位、冊数非公表。順位低下を冊数減少率にしない。MAIN/Shopping不採用。",
+   "url": "https://www.tohan.jp/wp/wp-content/uploads/2026/12/20261208.pdf",
+   "outcome": "下記監査表を参照。独立した新判定なし"
+  },
+  {
+   "n": "ビリーと魔法のはじまり／お姉ちゃんの翠くん",
+   "prior": "映画新顔2位・5位を審査。ビリー3日17.4万人。初週のみ、翌週維持・年代待ち。出演歌手は総合加点しない。",
+   "url": "https://eiga.com/ranking/jp",
+   "outcome": "下記監査表を参照。独立した新判定なし"
+  },
+  {
+   "n": "薬屋のひとりごと 第3期／アオのハコ Season2",
+   "prior": "配信パネル薬屋861人、前回822人。アオのハコ新顔193人。実人数を全国視聴人口へ外挿しない。",
+   "url": "https://play.rakuten.co.jp/static/ranking",
+   "outcome": "下記監査表を参照。独立した新判定なし"
+  },
+  {
+   "n": "モンスターハンターアウトランダーズ／プロ野球スピリッツＡ",
+   "prior": "国内App Store平均セルランで11→8、23→10位。売上金額・DL・継続利用は未確認。",
+   "url": "https://plato.9cguide.appspot.com/web_appstore_weekly.html",
+   "outcome": "下記監査表を参照。独立した新判定なし"
+  },
+  {
+   "n": "ローソン購入企画／年末消費意欲",
+   "prior": "12/8開始の購入企画を公式確認。博報堂11/4〜5・20〜69歳1500名の12月消費意欲54.0。月次意向を当週食品購入にしない。",
+   "url": "https://www.lawson.co.jp/recommend/sale/1buy1.html",
+   "outcome": "下記監査表を参照。独立した新判定なし"
+  },
+  {
+   "n": "bump／ピックルボール",
+   "prior": "前回最終確認12/6。今週の同条件実需を取得できず掲載終了。調査支持・予測・出荷の旧値を新しい加速にしない。",
+   "url": "https://www.asmarq.co.jp/data/gen_z_trends_26_second_half/",
+   "outcome": "下記監査表を参照。独立した新判定なし"
+  },
+  {
+   "n": "水光カラコン",
+   "prior": "前回最終確認12/6。今週の同条件実需を取得できず掲載終了。調査支持・予測・出荷の旧値を新しい加速にしない。",
+   "url": "https://prtimes.jp/main/html/rd/p/000000006.000186598.html",
+   "outcome": "下記監査表を参照。独立した新判定なし"
+  },
+  {
+   "n": "上海もち系スイーツ",
+   "prior": "前回最終確認12/6。今週の同条件実需を取得できず掲載終了。調査支持・予測・出荷の旧値を新しい加速にしない。",
+   "url": "https://www.asmarq.co.jp/data/gen_z_trends_26_second_half/",
+   "outcome": "下記監査表を参照。独立した新判定なし"
+  },
+  {
+   "n": "VIVANT IMMERSIVE MISSION",
+   "prior": "前回最終確認12/6。今週の同条件実需を取得できず掲載終了。調査支持・予測・出荷の旧値を新しい加速にしない。",
+   "url": "https://prtimes.jp/main/html/rd/p/000000006.000186598.html",
+   "outcome": "下記監査表を参照。独立した新判定なし"
+  },
+  {
+   "n": "ミツカン｜〆鍋 ゆず塩／鶏うま塩",
+   "prior": "前回最終確認12/6。今週の同条件実需を取得できず掲載終了。調査支持・予測・出荷の旧値を新しい加速にしない。",
+   "url": "https://www.mizkan.co.jp/file.jsp?id=2021_Renewal/files/pdf/company/newsrelease/detail/newsrelease-261204-70.pdf",
+   "outcome": "下記監査表を参照。独立した新判定なし"
+  },
+  {
+   "n": "Google Trends／非音楽UGC／食品POS",
+   "prior": "検索指数・非音楽UGC日次・SKU POSは取得できず。検索結果数や発表で代替しない。",
+   "url": "https://trends.google.com/trends/",
+   "outcome": "下記監査表を参照。独立した新判定なし"
+  },
+  {
+   "n": "ガチャ公式／YouTube／Spotify Viral",
+   "prior": "メーカー本文取得不可。YouTube日本・GLOBALの数値、Viralは公開チャート本文なし。公式Reels日次数値未確認。",
+   "url": "https://gashapon.jp/new/",
+   "outcome": "下記監査表を参照。独立した新判定なし"
+  }
+ ],
+ "limits": [
+  "今号の行動そのものに20代女性の直接根拠1/4。前年の関連行動の本人取材を含めると2/4。",
+  "同量の無作為抽出なし",
+  "新方式4週満了0件"
+ ]
+}

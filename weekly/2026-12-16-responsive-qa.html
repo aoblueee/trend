@@ -1,0 +1,41 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Trend Radar 12月16日号 表示確認</title><style>body{font:14px/1.6 system-ui;margin:14px;background:#f0f0f3;color:#141633}h1{font-size:18px}iframe{border:none;display:block;background:white}main{display:flex;flex-wrap:wrap;gap:12px}output{display:block;max-width:95vw}button{padding:9px;margin:5px}#wide{width:1240px;max-width:none}.row{max-width:100%;overflow:auto}</style>
+<h1>12/16 表示確認 ｜ <a href="../">本誌へ</a></h1><div id="log"></div><div id="controls"></div><main id="cases"></main>
+<script>
+const byId=id=>document.getElementById(id);
+const frames=[];
+for(const [k,v] of Object.entries({top:'巻頭',story:'遊び',shopping:'買い物',seeds:'次の芽',music:'音楽',data:'資料',history:'グラフ'})){
+ const b=document.createElement('button');b.textContent=v;b.onclick=()=>frames.forEach(f=>{const d=f.contentDocument;if(k==='history'){d.getElementById('archive').open=true;d.querySelector('#history details').open=true}d.getElementById(k).scrollIntoView()});byId('controls').append(b);
+}
+for(const w of [375,390,430,1240]){
+ const f=document.createElement('iframe'),box=document.createElement('div'),log=document.createElement('output');
+ box.className='row';f.width=w;f.height=850;f.title='幅'+w;log.innerText=w+'px　読込中';byId('log').append(log);
+ box.append(w+'px',f);byId('cases').append(box);frames.push(f);
+ f.onload=async()=>{
+ try{
+ const d=f.contentDocument,get=id=>d.getElementById(id),q=s=>d.querySelector(s),qa=s=>Array.from(d.querySelectorAll(s));
+ await d.fonts.ready;
+ const problems=[];function ok(v,t){if(!v)problems.push(t)}
+ function width(s){ok(d.documentElement.scrollWidth<=w,s+' 幅'+d.documentElement.scrollWidth)}
+ ok(d.title.includes('12月16日号'),'号不一致');
+ width('初期');ok(get('penart').getBoundingClientRect().width>200,'巻頭図');
+ q('button[data-color=green]').click();q('button[data-shape=star]').click();
+ ok(get('choice').textContent==='若草色と星'&&f.contentWindow.getComputedStyle(get('stell')).display!=='none','ペンの切替');
+ q('button[data-color=pink]').click();q('button[data-shape=moon]').click();
+ for(const [k,n] of [['budget',3],['rank',3],['voice',3],['all',6]]){
+ q('[data-buy='+k+']').click();ok(qa('.shoprow:not([hidden])').length===n,'買い物'+k)}
+ get('expand').click();ok(qa('.shoprow[open]').length===6,'比較');width('比較');get('expand').click();
+ for(const [k,n] of [['global',10],['early',5],['japan',10]]){
+ q('[data-m='+k+']').click();ok(qa('#musiclist .track').length===n,'音楽'+k);width('音楽'+k)}
+ qa('details').forEach(x=>x.open=true);
+ for(const b of qa('[data-month]')){
+ b.click();width('資料'+b.textContent);ok(q('#chart circle')&&q('#chart svg').getBoundingClientRect().width>100,'推移');ok(q('#ranks .entry')&&q('#archiveMusic .track')&&q('#analysiscard .entry'),'月別');
+ for(const c of qa('#filters button').map(x=>x.dataset.category)){qa('#filters button').find(x=>x.dataset.category===c).click();ok(q('#ranks .entry'),'分類')}
+ ok(!/(undefined|NaN)/.test(d.body.innerText),'欠損'+b.textContent)}
+ get('series').selectedIndex=1;get('series').dispatchEvent(new Event('change'));ok(q('#chart circle'),'グラフ切替');
+ q('[data-month=dec]').click();qa('details').forEach(x=>x.open=false);
+ width('復帰');f.contentWindow.scrollTo(0,0);
+ log.textContent=w+'px　'+(problems.length?problems.join(' / '):'合格　全幅・作例・比較・3市場・6か月・分類・グラフ');
+ }catch(e){log.textContent=w+'px 確認できず '+String(e)}
+ };f.src='../index.html?check=20261216';
+}
+</script></html>
