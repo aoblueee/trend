@@ -1,0 +1,62 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Trend Radar 共通 表示確認</title><style>body{font:14px/1.6 system-ui;margin:14px;background:#f0f0f3;color:#141633}h1{font-size:18px}iframe{border:none;display:block;background:white}main{display:flex;flex-wrap:wrap;gap:12px}output{display:block;max-width:95vw}button{padding:9px;margin:5px}#wide{width:1240px;max-width:none}.row{max-width:100%;overflow:auto}</style>
+<h1>Trend Radar 表示確認 ｜ <a href="../">本誌へ</a></h1><div id="log"></div><div id="controls"></div><main id="cases"></main>
+<script>
+const byId=id=>document.getElementById(id);
+const frames=[];
+for(const [k,v] of Object.entries({top:'巻頭',story:'特集',shopping:'買い物',seeds:'次の芽',music:'音楽',data:'資料',history:'グラフ'})){
+ const b=document.createElement('button');b.textContent=v;b.onclick=()=>frames.forEach(f=>{const d=f.contentDocument;if(k==='history'){d.getElementById('archive').open=true;d.querySelector('#history details').open=true}d.getElementById(k)?.scrollIntoView()});byId('controls').append(b);
+}
+for(const w of [375,390,430,1240]){
+ const f=document.createElement('iframe'),box=document.createElement('div'),log=document.createElement('output');
+ box.className='row';f.width=w;f.height=850;f.title='幅'+w;log.innerText=w+'px　読込中';byId('log').append(log);
+ box.append(w+'px',f);byId('cases').append(box);frames.push(f);
+ f.onload=async()=>{
+ try{
+ const d=f.contentDocument,get=id=>d.getElementById(id),q=s=>d.querySelector(s),qa=s=>Array.from(d.querySelectorAll(s));
+ await d.fonts.ready;
+ const problems=[];function ok(v,t){if(!v)problems.push(t)}
+ function width(s){ok(d.documentElement.scrollWidth<=w,s+' 幅'+d.documentElement.scrollWidth)}
+ const day=d.body.dataset.issue;
+ const params=new URLSearchParams(location.search);
+ ok(day&&(!params.has('date')||day===params.get('date')),'日付');
+ await Promise.all(qa('img').map(async img=>{img.loading='eager';await img.decode();ok(img.naturalWidth>0,'画像')}));
+ width('初期');
+ ok(q('#cover figure').getBoundingClientRect().width>200,'巻頭');
+ if(get('maker')){
+  const swatch=q('button[data-color=green]');
+  ok(parseFloat(f.contentWindow.getComputedStyle(swatch,'::before').height)>10,'色見本');
+  swatch.click();q('button[data-shape=star]').click();
+  ok(get('choice').textContent==='若草色と星'&&f.contentWindow.getComputedStyle(get('stell')).display!=='none','ペン');
+  q('button[data-color=pink]').click();q('button[data-shape=moon]').click();
+ }
+ const items=qa('.shoprow');
+ for(const b of qa('[data-buy]')){
+  const k=b.dataset.buy;b.click();
+  const filtered=items.filter(x=>k==='all'||(k==='budget'?x.dataset.amount!==''&&+x.dataset.amount<=1000:x.dataset.kind===k));
+  ok(items.every(x=>x.hidden!==filtered.includes(x))&&get('howmany').textContent===filtered.length+'テーマ','絞り込み'+k);
+ }
+ q('[data-buy=all]').click();get('expand').click();
+ ok(qa('.shoprow[open]').length===items.length,'比較');width('比較');get('expand').click();
+ for(const [k,n] of [['global',10],['early',5],['japan',10]]){
+  q('[data-m='+k+']').click();ok(qa('#musiclist .track').length===n,'音楽'+k);width('音楽'+k);
+ }
+ qa('details').forEach(x=>x.open=true);
+ const months=qa('[data-month]');
+ for(const b of months){
+  b.click();width('月別 '+b.textContent);
+  ok(q('#chart circle')&&q('#chart svg').getBoundingClientRect().width>100,'推移');
+  ok(get('ranks').textContent&&q('#archiveMusic .track')&&q('#analysiscard .entry'),'月別');
+  for(const c of qa('#filters button').slice(1).map(x=>x.dataset.category)){
+   qa('#filters button').find(x=>x.dataset.category===c).click();ok(q('#ranks .entry'),'分類');
+  }
+  ok(!/(undefined|NaN)/.test(d.body.innerText),'欠損'+b.textContent);
+ }
+ get('series').selectedIndex=1;get('series').dispatchEvent(new Event('change'));ok(q('#chart circle'),'グラフ切替');
+ months.at(-1).click();qa('details').forEach(x=>x.open=false);
+ width('復帰');f.contentWindow.scrollTo(0,0);
+ log.textContent=w+'px　'+day+'　'+(problems.length?problems.join(' / '):'合格　巻頭・買い物'+items.length+'件・音楽・'+months.length+'か月・分類・グラフ');
+ }catch(e){log.textContent=w+'px 確認できず '+String(e)}
+ };
+ f.src='../'+(new URLSearchParams(location.search).has('preview')?'preview':'index')+'.html?check='+Date.now();
+}
+</script></html>
